@@ -1,8 +1,10 @@
 ---
 categories:
+- Center Parcs
 - Cycle infrastructure
 - Cycle rides
 - Cycling
+- Series
 - United Kingdom
 date: 2026-05-01 21:02:07 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2026-05-01-riding-the-redways-of-milton-keynes/img_1062.webp
@@ -20,10 +22,6 @@ Like when we visited [Center Parcs Elveden Forest in 2025]({{ site.baseurl }}/20
 Originally starting as the largest of a number of proposed new towns in the 1960s, Milton Keynes has now developed into a city with a population of around 250,000. Made up of a number of existing towns and villages, with a design concept of the "forest city", Milton Keynes is now one of the UK's greenest cities.
 
 In addition to the amount of fantastic green spaces, the city has some unique features you don't typically see in the UK. It's organised around a grid system and has extensive grade separation between motor traffic and active travel.
-
-While I've read and watched plenty about Milton Keynes in the past, I still ended up going down a YouTube rabbit hole before our trip. If you too would like to know more about the history of Milton Keynes, I recommend watching this informative video, telling the story by the people who were part of the Development Corporation.
-
-[![YouTube video](https://img.youtube.com/vi/gKgi6V-oe4E/hqdefault.jpg)](https://www.youtube.com/watch?v=gKgi6V-oe4E)
 
 ## Milton Keynes Centre
 
