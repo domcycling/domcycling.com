@@ -21,18 +21,35 @@ tags:
 - Castelo de São Jorge
 - Chiado
 - Costa de Caparica
+- EuroVelo
 - Gira
 - Graça
 - Tagus
 title: 'Lisbon 26: Cycling in Lisbon'
 ---
 
+As I mentioned in [Two weeks in Lisbon]({{ site.baseurl }}/2026/11/22/two-weeks-in-lisbon/), I wasn't expecting much from Lisbon in terms of cycling, based on what my research had told me before the trip. So, based on that, I wasn't planning to do much cycling. While that did turn out to true, I was surprised by some of what I saw for cycling in the city.
+
+It's fair to say, if you're in the old town, you probably won't see much in the way of cycling infrastructure. The steep, narrow streets that make up some of the older areas of the city, like Alfama, Chiado and Bairro Alto aren't particularly well suited to having dedicated cycling infrastructure. Though if you go down to Baixa, there's a north to south route, taking you from Praça do Comércio to Praça da Figueira and beyond.
+
+![Cycle lane on Rua da Prata](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_8757.webp){: loading="lazy"}
+
+Probably the most popular spot for cycling is along the Tagus river, with the section from Cais do Sodré to the west forming part of EuroVelo 1, the Atlantic Coast Route, which goes from Portugal, all the way up to Scotland. As you can imagine, this route is pretty flat, contrasting with much of Lisbon, though the quality of the route is pretty variable, as I'm come on to later.
+
+![People cycling on Avenida Ribeira das Naus, next to the Tagus](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6715.webp){: loading="lazy"}
+
+Heading north of the Praça Dom Pedro IV, either along Avenida da Liberdade or Rua da Palma, the roads are wider and the gradients more gentle. Around here, you start to see the semblance of a cycle network, with a combination of protected cycle lanes and cycle streets. This is particularly true in the area around Campo Pequeno, though more on this to come.
+
+![Person riding a Yuba cargo bike at Doca de Santo Amaro](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_7989.webp){: loading="lazy"}
+
+In terms of cycling culture, I have to say I didn't see a great of evidence of that. With just [0.6% of trips being made by cycle](https://discerningcyclist.com/lisbon-cycling/){: target="_blank"}, according to figures from 2017, it puts Lisbon way down the list of European cities. Though that number is increasing and work has been done to increase the number of safe cycle routes, with there being [six major cycle routes in greater Lisbon](https://ridelisbon.com/lisbon/cycling/){: target="_blank"}.
+
 <div class="gallery" markdown="1">
 ![Cycle lanes in Praça da Figueira](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_5942.webp){: loading="lazy"}
 ![Person cycling along the Tagus river path](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6254.webp){: loading="lazy"}
 ![Tagus river path](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6294.webp){: loading="lazy"}
-![A very bumpy, poorly marked cycle lane](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6310.webp){: loading="lazy"}
-![A very bumpy, poorly marked cycle lane](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6311.webp){: loading="lazy"}
+![A very bumpy, poorly marked cycle lane, next to the Tagus](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6310.webp){: loading="lazy"}
+![A very bumpy, poorly marked cycle lane, next to the Tagus](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6311.webp){: loading="lazy"}
 ![People cycling on Avenida Ribeira das Naus, next to the Tagus](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6715.webp){: loading="lazy"}
 ![Cycle path on Avenida Tenente Coronel Melo Antunes, Carcavelos](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6732.webp){: loading="lazy"}
 ![Docked Gira bikes in Belém](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6908.webp){: loading="lazy"}
@@ -47,6 +64,32 @@ title: 'Lisbon 26: Cycling in Lisbon'
 </div>
 
 ## The Seven Hills of Lisbon by e-Bike
+
+Whenever we go somewhere new, we often like to get ourselves on a organised bike tour, if we can. It's a great way to get your bearings and helps with getting about for the rest of the trip. This is something we've done with Fat Tire Bike Tours in [Berlin]({{ site.baseurl }}/2025/02/26/berlin-23-fat-tire-tour-of-berlin/) in [Paris]({{ site.baseurl }}/2025/05/31/paris-24-fat-tire-tour-of-paris/).
+
+While I was fairly familiar with Lisbon, having been there previously, I hadn't actually explored much of the city. So getting on a bike tour early in our trip was high up the list, it was just a question of which one. Before our trip, I researched some options before going and not wanting to just ride along the river, I found a tour that'd explore more of the city.
+
+Settling on [The Seven Hills of Lisbon by e-Bike](https://www.airbnb.co.uk/experiences/42197){:target="_blank"}, we arranged to go on the tour in the afternoon of our second full day in Lisbon. That might not have been the wisest of decisions, as it was pretty scorching, though thankfully, we'd at least be riding e-bikes.
+
+Meeting at the shop where the bike tour would begin, which was located behind Lisbon's Military Museum, we arrived and got sized up for appropriate e-bikes. All of the e-bikes were Scott Sub Tour bikes, which felt pretty robust and powerful, though you wouldn't want to be riding them without e-assist.
+
+Once all of our group arrived, we set off, initially along the riverfront and then made our way up into Alfama. This was our first taste of dealing with the steep gradients on the e-bikes and we were pleasantly by just how easy the e-bikes made it. Given we would be going up some pretty steep hills, it wasn't necessary to go higher than the lowest two assist modes.
+
+Riding through Alfama, fairly close to our Airbnb apartment, we made our way on the winding streets towards Graça. As I mentioned, on these old streets, there wasn't anything in the way of cycling infrastructure, but fortunately, traffic levels were really low.
+
+We made our way up to the Miradouro da Senhora do Monte viewpoint, where we parked the bikes and stopped for a cool drink, admire the view and take some photos. From here, there was fantastic views across the city and north out to the greater Lisbon region.
+
+Setting off again, we made our way down the hill and onto Avenida General Roçadas. From there, we took a few turnings and started ascending up to the next viewpoint, Miradouro da Penha de França. We stopped again for a short break to enjoy the view, before setting off again, back down the hill.
+
+Turning on to Avenida Almirante Reis, we got our first taste of some actual cycling infrastructure, though it wasn't the best. The cycle lanes were situated down the middle of the road, either side of the central reservation, with just small armadillos for protection. The armadillos can be easily driven over, so don't really act as a deterrent to people driving into the cycle lane.
+
+Things improved when we turned onto Avenida Guerra Junqueiro, where we were now riding in a wand-protected cycle lane, correctly positioned to the right of the general traffic lane and parked cars. Things improved again further along as it turned into a bidirectional cycle path, fully separated from the main carriageway. 
+
+We crossed the road at Praça de Londres, then made our way onto the small residential streets behind Church of Saint John of God. On these streets around Campo Pequeno, we made our way along a number of pedestrian priority streets, with signage not dissimilar to the Dutch woonerf (living street) signs. There was also designated cycle streets, with markings on the road and some modal filters. With high density, lots of greenery and shade, it looked like quite a pleasant neighbourhood.
+
+We left the neighbourhood and made our way along Avenida Visconde de Valmor, where the cycling infrastructure continued. Arriving at Avenida da República, we crossed the road then continued along another bidirectional cycle path running down the middle of the street, separated from the main carriageway by parking and shaded by trees, which was very pleasant.
+
+Things continued in a similar vein as we turned onto Avenida Duque de Ávila, with more tree-lined bidirectional cycle paths. Contining along, Avenida Duque de Ávila turned into Augusto de Aguiar as we crossed a couple of junctions, while the cycle paths carried on. 
 
 <div class="gallery" markdown="1">
 ![Riding on Rua do Jardim do Tabaco](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6434.webp){: loading="lazy"}
@@ -67,7 +110,7 @@ title: 'Lisbon 26: Cycling in Lisbon'
 ![Street art at Travessa do Monte](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6465.webp){: loading="lazy"}
 ![Riding up Travessa do Monte](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6468.webp){: loading="lazy"}
 ![Stopping for a photo at Miradouro da Senhora do Monte](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6483.webp){: loading="lazy"}
-![Waiting at the lights on Avenida Gen. Roçadas](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6510.webp){: loading="lazy"}
+![Waiting at the lights on Avenida General Roçadas](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6510.webp){: loading="lazy"}
 ![Riding an e-bike on Travessa do Calado](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6515.webp){: loading="lazy"}
 ![Riding up Rua Marques da Silva](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6519.webp){: loading="lazy"}
 ![Riding down Rua Marques da Silva](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6530.webp){: loading="lazy"}
