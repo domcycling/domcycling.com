@@ -132,7 +132,3 @@ We returned along this route again during our stay to visit the rather excellent
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-01-netherlands-18-the-route-to-enkhuizen/20180528_175920.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-01-netherlands-18-the-route-to-enkhuizen/20180528_180031.webp){: loading="lazy"}
 </div>
-
-Back to part 1 – [Around Bovenkarspel]({{ site.baseurl }}/2018/06/30/netherlands-18-around-bovenkarspel/)
-
-Next to part 3 – [A day at the Zuiderzee Museum]({{ site.baseurl }}/2018/07/03/netherlands-18-a-day-at-the-zuiderzee-museum/)

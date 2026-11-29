@@ -52,7 +52,3 @@ We head into Haagse Bos down one of the cycle routes, there's both cycle and wa
 ![The cycle path alongside the N44](https://f000.backblazeb2.com/file/domcycling/2015-06-14-netherlands-15-the-route-to-wassenaarse-slag/dsc_5078-e1608760840770.webp){: loading="lazy"}
 ![Heading towards Den Haag Centraal after exiting Haagse Bos](https://f000.backblazeb2.com/file/domcycling/2015-06-14-netherlands-15-the-route-to-wassenaarse-slag/dsc_5079-e1608760230690.webp){: loading="lazy"}
 </div>
-
-Back to part 1 - [Around The Hague]({{ site.baseurl }}/2015/06/13/netherlands-15-around-the-hague/)
-
-Next to part 3 - [Around Duinrell]({{ site.baseurl }}/2015/07/05/netherlands-15-around-duinrell/)

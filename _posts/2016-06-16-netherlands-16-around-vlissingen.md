@@ -95,7 +95,3 @@ It would be nice to be there again in better weather, to fully appreciate the ar
 ![](https://f000.backblazeb2.com/file/domcycling/2016-06-16-netherlands-16-around-vlissingen/dsc_84181.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2016-06-16-netherlands-16-around-vlissingen/p1150816.webp){: loading="lazy"}
 </div>
-
-Back to part 1 – [Dutch bikes]({{ site.baseurl }}/2016/06/14/netherlands-16-dutch-bikes/)
-
-Next to part 3 – [The route to Middelburg]({{ site.baseurl }}/2016/06/17/netherlands-16-the-route-to-middelburg/)

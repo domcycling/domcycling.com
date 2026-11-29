@@ -52,7 +52,3 @@ A trip to Duinrell isn't complete without having bikes to explore. If you're dri
 ![Typical cycle path in Wassenaar](https://f000.backblazeb2.com/file/domcycling/2015-07-05-netherlands-15-around-duinrell/p1120081-e1608760693277.webp){: loading="lazy"}
 ![Typical cycle path in Wassenaar](https://f000.backblazeb2.com/file/domcycling/2015-07-05-netherlands-15-around-duinrell/p1120083-e1608760686510.webp){: loading="lazy"}
 </div>
-
-Back to part 2 - [The route to Wassenaarse Slag]({{ site.baseurl }}/2015/06/14/netherlands-15-the-route-to-wassenaarse-slag/)
-
-Next to part 4 - [The route to Leiden]({{ site.baseurl }}/2015/07/20/netherlands-15-the-route-to-leiden/)

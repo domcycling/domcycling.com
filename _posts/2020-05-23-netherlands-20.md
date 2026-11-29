@@ -136,5 +136,3 @@ After the petting zoo, we spent a relaxing afternoon in Westerpark, before headi
 ![](https://f000.backblazeb2.com/file/domcycling/2020-05-23-netherlands-20/p1030627.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2020-05-23-netherlands-20/p1030656.webp){: loading="lazy"}
 </div>
-
-Next to part 2 - [2012]({{ site.baseurl }}/2020/05/30/netherlands-20-2012/)

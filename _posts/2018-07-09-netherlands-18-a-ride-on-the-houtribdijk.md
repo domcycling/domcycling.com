@@ -114,7 +114,3 @@ I had hoped to record the whole ride on my camera, but I ran out of storage spac
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-09-netherlands-18-a-ride-on-the-houtribdijk/20180531_200908.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-09-netherlands-18-a-ride-on-the-houtribdijk/20180531_200920.webp){: loading="lazy"}
 </div>
-
-Back to part 5 – [A day out in Hoorn]({{ site.baseurl }}/2018/07/08/netherlands-18-a-day-out-in-hoorn/)
-
-Next to part 7 – [The route to Madurodam]({{ site.baseurl }}/2018/07/15/netherlands-18-the-route-to-madurodam/)

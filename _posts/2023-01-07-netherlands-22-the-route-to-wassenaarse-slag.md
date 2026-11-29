@@ -84,20 +84,3 @@ After a fun afternoon eating, drinking and messing around on the beach, we heade
 ![Riding down the hill at Wassenaarseslag, where the motor lanes and cycle paths converge](https://f000.backblazeb2.com/file/domcycling/2023-01-07-netherlands-22-the-route-to-wassenaarse-slag/20220801_194736.webp){: loading="lazy"}
 ![Passing the Pannenkoekenhuis, just before Duinrell](https://f000.backblazeb2.com/file/domcycling/2023-01-07-netherlands-22-the-route-to-wassenaarse-slag/20220801_195129.webp){: loading="lazy"}
 </div>
-
-## More Netherlands 22 posts
-
-* [Around Wassenaar and Valkenburg]({{ site.baseurl }}/2022/12/28/netherlands-22-around-wassenaar-and-valkenburg/)
-* [The route to Vlietland]({{ site.baseurl }}/2023/01/01/netherlands-22-the-route-to-vlietland/)
-* [The route to Wassenaarse Slag]({{ site.baseurl }}/2023/01/07/netherlands-22-the-route-to-wassenaarse-slag/)
-* [A multimodal trip to Rotterdam]({{ site.baseurl }}/2023/01/15/netherlands-22-a-multimodal-trip-to-rotterdam/)
-* [The route to Katwijk and Noordwijk]({{ site.baseurl }}/2023/01/23/the-route-to-katwijk-and-noordwijk/)
-* [The route to Leiden]({{ site.baseurl }}/2023/02/01/netherlands-22-the-route-to-leiden/)
-* [Around Zaandam]({{ site.baseurl }}/2023/03/13/netherlands-22-around-zaandam/)
-* [The route to NDSM]({{ site.baseurl }}/2023/03/26/netherlands-22-the-route-to-ndsm/)
-* [The route to Amsterdam]({{ site.baseurl }}/2023/04/10/netherlands-22-the-route-to-amsterdam/)
-* [The route to Zaanse Schans]({{ site.baseurl }}/2023/04/22/netherlands-22-the-route-to-zaanse-schans/)
-* [The route to Zwembad De Breek]({{ site.baseurl }}/2023/04/29/netherlands-22-the-route-to-zwembad-de-breek/)
-* [Riding around Hembrug]({{ site.baseurl }}/2023/05/07/netherlands-22-riding-around-hembrug/)
-* [Zaandam by boat]({{ site.baseurl }}/2023/05/13/netherlands-22-zaandam-by-boat/)
-* [A day out in Delft]({{ site.baseurl }}/2023/05/25/netherlands-22-a-day-out-in-delft/)

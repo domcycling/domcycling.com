@@ -179,7 +179,3 @@ Once over the canal, it was a short ride until we were back onto Straatweg and o
 ![Back on Amsterdamsestraatweg](https://f000.backblazeb2.com/file/domcycling/2017-06-24-netherlands-17-the-route-to-de-haar-castle/p1230989.webp){: loading="lazy"}
 ![Commuters leaving Utrecht on Amsterdamsestraatweg](https://f000.backblazeb2.com/file/domcycling/2017-06-24-netherlands-17-the-route-to-de-haar-castle/p1230991.webp){: loading="lazy"}
 </div>
-
-Back to part 1 – [Cycle parking in Utrecht]({{ site.baseurl }}/2017/06/22/netherlands-17-cycle-parking-in-utrecht/)
-
-Next to part 3 – [Around Utrecht Centraal Station]({{ site.baseurl }}/2017/06/25/netherlands-17-around-utrecht-centraal-station/)

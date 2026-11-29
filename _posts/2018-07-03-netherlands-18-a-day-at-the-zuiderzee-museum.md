@@ -138,7 +138,3 @@ After another break at the restaurant for an ice cream and to cool down, we got 
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-03-netherlands-18-a-day-at-the-zuiderzee-museum/20180529_162034.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-03-netherlands-18-a-day-at-the-zuiderzee-museum/20180529_150410.webp){: loading="lazy"}
 </div>
-
-Back to part 2 – [The route to Enkhuizen]({{ site.baseurl }}/2018/07/01/netherlands-18-the-route-to-enkhuizen/)
-
-Next to part 4 – [A day out in Amsterdam]({{ site.baseurl }}/2018/07/06/netherlands-18-a-day-out-in-amsterdam/)

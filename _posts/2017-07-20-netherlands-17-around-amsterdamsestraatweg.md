@@ -133,7 +133,3 @@ Riding along Marnixlaan, I was soon back at Amsterdamsestraatweg and at our ap
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-20-netherlands-17-around-amsterdamsestraatweg/p1230402-e1672174757609.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-20-netherlands-17-around-amsterdamsestraatweg/p1230404-e1672174809737.webp){: loading="lazy"}
 </div>
-
-Back to part 5 - [The route to Griftpark]({{ site.baseurl }}/2017/07/07/netherlands-17-the-route-to-griftpark/)
-
-Next to part 7 - [The route to Wassenaarse Slag]({{ site.baseurl }}/2017/07/22/netherlands-17-the-route-to-wassenaarse-slag/)

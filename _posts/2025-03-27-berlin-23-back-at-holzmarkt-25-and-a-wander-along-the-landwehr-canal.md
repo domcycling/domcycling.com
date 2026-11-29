@@ -232,18 +232,3 @@ So that's the last of the Berlin 23 posts. I've really enjoyed revisiting what w
 In both cities, I was pleasantly surprised by easy it was to get about by bike. While neither is up to the standard of a typical Dutch city, they're both significantly better than anywhere in the UK, including London.
 
 Now that I've finished our Berlin trip, I'll be moving on to our 2024 trips to Paris and The Netherlands, so be sure to come back soon!
-
-## More Berlin 23 posts
-
-* [Back again in Berlin]({{ site.baseurl }}/2024/10/18/berlin-23-back-again-in-berlin/)
-* [Top of Berliner Fernsehturm, Berlin’s TV Tower]({{ site.baseurl }}/2024/10/25/berlin-23-top-of-berliner-fernsehturm-berlins-tv-tower/)
-* [A rainy Sunday in Mauerpark]({{ site.baseurl }}/2024/11/02/berlin-23-a-rainy-sunday-in-mauerpark/)
-* [Riding around Mitte and Tiergarten]({{ site.baseurl }}/2024/12/27/berlin-23-riding-around-mitte-and-tiergarten/)
-* [Stasi Museum]({{ site.baseurl }}/2025/01/24/berlin-23-stasi-museum/)
-* [Holzmarkt 25]({{ site.baseurl }}/2025/02/08/berlin-23-holzmarkt-25/)
-* [Berlin Wall Memorial on Bernauer Straße]({{ site.baseurl }}/2025/02/23/berlin-23-berlin-wall-memorial-on-bernauer-strase/)
-* [Fat Tire Tour of Berlin]({{ site.baseurl }}/2025/02/26/berlin-23-fat-tire-tour-of-berlin/)
-* [A long wait for a kebab and a ride on an old runway at Tempelhofer Feld]({{ site.baseurl }}/2025/03/07/berlin-23-a-long-wait-for-a-kebab-and-a-ride-on-an-old-runway-at-tempelhofer-feld/)
-* [DDR Museum]({{ site.baseurl }}/2025/03/09/berlin-23-ddr-museum/)
-* [Back at Tempelhofer Feld]({{ site.baseurl }}/2025/03/21/berlin-23-back-at-tempelhofer-feld/)
-* [Back at Holzmarkt 25 and a wander along the Landwehr Canal]({{ site.baseurl }}/2025/03/27/berlin-23-back-at-holzmarkt-25-and-a-wander-along-the-landwehr-canal/)

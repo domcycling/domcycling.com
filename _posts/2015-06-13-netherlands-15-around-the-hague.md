@@ -38,5 +38,3 @@ On the trip, our eldest, now six, was riding his own bike. While the youngest wa
 ![In the door zone on the way back to the centre](https://f000.backblazeb2.com/file/domcycling/2015-06-13-netherlands-15-around-the-hague/dsc_4941-e1608760283198.webp){: loading="lazy"}
 ![Riding up the Kalvermarkt, back to our apartment](https://f000.backblazeb2.com/file/domcycling/2015-06-13-netherlands-15-around-the-hague/dsc_4949-e1608760276182.webp){: loading="lazy"}
 </div>
-
-Next to part 2 - [The route to Wassenaarse Slag]({{ site.baseurl }}/2015/06/14/netherlands-15-the-route-to-wassenaarse-slag/)

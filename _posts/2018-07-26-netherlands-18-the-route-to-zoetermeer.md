@@ -328,5 +328,3 @@ The ride there from Duinrell takes you through some fantastic scenery and is wel
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-26-netherlands-18-the-route-to-zoetermeer/20180608_161512.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-26-netherlands-18-the-route-to-zoetermeer/20180608_161752.webp){: loading="lazy"}
 </div>
-
-Back to part 9 – [Around Wassenaar]({{ site.baseurl }}/2018/07/20/netherlands-18-around-wassenaar/)

@@ -126,12 +126,3 @@ Again, makes you think.
 ![](https://f000.backblazeb2.com/file/domcycling/2024-06-28-helsinki-23-oodi-helsinki-central-library/20230731_121408.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2024-06-28-helsinki-23-oodi-helsinki-central-library/20230731_123047.webp){: loading="lazy"}
 </div>
-
-## More Helsinki 23 posts
-
-* [Cycling in Helsinki]({{ site.baseurl }}/2024/05/14/helsinki-23-cycling-in-helsinki/)
-* [Riding Baana, the start of a 150 km planned cycle network]({{ site.baseurl }}/2024/06/13/helsinki-23-riding-baana-the-start-of-a-150-km-planned-cycle-network/)
-* [Boat trip to Suomenlinna]({{ site.baseurl }}/2024/06/15/helsinki-23-boat-trip-to-suomenlinna/)
-* [Alvar Aalto’s National Pensions Institute]({{ site.baseurl }}/2024/06/25/helsinki-23-alvar-aaltos-national-pensions-institute/)
-* [Oodi Helsinki Central Library]({{ site.baseurl }}/2024/06/28/helsinki-23-oodi-helsinki-central-library/)
-* [Public Transport in Helsinki]({{ site.baseurl }}/2024/07/13/helsinki-23-public-transport-in-helsinki/)

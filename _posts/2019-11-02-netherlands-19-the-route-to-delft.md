@@ -342,5 +342,3 @@ It was very pleasant ride to Delft. Something I've been wanting to do for a whil
 ![](https://f000.backblazeb2.com/file/domcycling/2019-11-02-netherlands-19-the-route-to-delft/20190606_161126.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2019-11-02-netherlands-19-the-route-to-delft/20190606_161217.webp){: loading="lazy"}
 </div>
-
-Back to part 4 – [The route to Voorburg]({{ site.baseurl }}/2019/09/28/netherlands-19-the-route-to-voorburg/)

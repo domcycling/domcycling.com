@@ -63,7 +63,3 @@ Stopping at the steps above the cycle parking at Jaarbeursplein, you can see th
 ![](https://f000.backblazeb2.com/file/domcycling/2017-06-25-netherlands-17-around-utrecht-centraal-station/dsc_03111.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2017-06-25-netherlands-17-around-utrecht-centraal-station/dsc_0315.webp){: loading="lazy"}
 </div>
-
-Back to part 2 – [The route to De Haar Castle]({{ site.baseurl }}/2017/06/24/netherlands-17-the-route-to-de-haar-castle/)
-
-Next to part 4 - [Around Utrecht centre]({{ site.baseurl }}/2017/07/02/netherlands-17-around-utrecht-centre/)

@@ -109,7 +109,3 @@ After a lovely ride back in the afternoon sun, we were back at Duinrell in time 
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-24-netherlands-17-the-route-to-stoomtrein-katwijk-leiden/dsc_1226.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-24-netherlands-17-the-route-to-stoomtrein-katwijk-leiden/dsc_1228.webp){: loading="lazy"}
 </div>
-
-Back to part 7 - [The route to Wassenaarse Slag]({{ site.baseurl }}/2017/07/22/netherlands-17-the-route-to-wassenaarse-slag/)
-
-Next to part 9 - [The route to Leiden]({{ site.baseurl }}/2017/07/26/netherlands-17-the-route-to-leiden/)

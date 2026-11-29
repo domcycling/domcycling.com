@@ -1,4 +1,5 @@
 ---
+category: Berlin 23
 layout: page
 permalink: /series/berlin-23/
 title: Berlin 23

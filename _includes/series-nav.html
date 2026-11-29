@@ -1,0 +1,62 @@
+{%- comment -%}
+  Series navigation: previous/next links and a collapsible list of every post in the post's series.
+  The series is the page under /series/ whose `category` is one of this post's categories.
+  Posts are in date order, as on the series page. Sets `series_nav_shown` so post.html can skip its generic nav.
+{%- endcomment -%}
+{%- assign series_page = nil -%}
+{%- for p in site.pages -%}
+  {%- if p.category and p.permalink contains "/series/" and p.layout != "category" and page.categories contains p.category -%}
+    {%- assign series_page = p -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if series_page -%}
+{%- assign series_posts = site.categories[series_page.category] | sort: "date" -%}
+{%- assign title_prefix = series_page.title | append: ": " -%}
+{%- assign series_total = series_posts | size -%}
+{%- assign series_pos = 0 -%}
+{%- assign series_prev = nil -%}
+{%- assign series_next = nil -%}
+{%- for p in series_posts -%}
+  {%- if p.url == page.url -%}
+    {%- assign series_pos = forloop.index -%}
+    {%- unless forloop.first -%}{%- assign prev_index = forloop.index0 | minus: 1 -%}{%- assign series_prev = series_posts[prev_index] -%}{%- endunless -%}
+    {%- unless forloop.last -%}{%- assign series_next = series_posts[forloop.index] -%}{%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- if series_pos > 0 and series_total > 1 -%}
+{%- assign series_nav_shown = true -%}
+<nav class="series-nav" aria-label="{{ series_page.title | escape }} series">
+  {%- if series_prev or series_next %}
+  <div class="post-nav">
+    {%- if series_prev %}
+    <a class="post-nav-prev" href="{{ series_prev.url | relative_url }}">
+      <span class="post-nav-label">&larr; Previous in series</span>
+      <span class="post-nav-title">{{ series_prev.title | replace: " ", " " | remove_first: title_prefix }}</span>
+    </a>
+    {%- endif %}
+    {%- if series_next %}
+    <a class="post-nav-next" href="{{ series_next.url | relative_url }}">
+      <span class="post-nav-label">Next in series &rarr;</span>
+      <span class="post-nav-title">{{ series_next.title | replace: " ", " " | remove_first: title_prefix }}</span>
+    </a>
+    {%- endif %}
+  </div>
+  {%- endif %}
+  <details class="series-list">
+    <summary>{{ series_page.title }}: post {{ series_pos }} of {{ series_total }}</summary>
+    <ol>
+      {%- for p in series_posts %}
+      {%- assign p_title = p.title | replace: " ", " " | remove_first: title_prefix %}
+      {%- if p.url == page.url %}
+      <li aria-current="page"><strong>{{ p_title }}</strong></li>
+      {%- else %}
+      <li><a href="{{ p.url | relative_url }}">{{ p_title }}</a></li>
+      {%- endif %}
+      {%- endfor %}
+    </ol>
+    <p><a href="{{ series_page.permalink | relative_url }}">View the {{ series_page.title }} series page</a></p>
+  </details>
+</nav>
+{%- endif -%}
+{%- endif -%}

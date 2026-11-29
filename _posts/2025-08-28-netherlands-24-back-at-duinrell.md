@@ -236,23 +236,3 @@ That's it for the first post of the Duinrell leg of our Netherlands 24 trip. I'l
 This includes places we've been many times, such as to the beach at Wassenaarseslag and to Leiden, but also further afield, to Den Haag, the Burgemeester Waaijerbrug bridge and Huis ten Bosch, the royal palace in the woods.
 
 At some point, I'll update my [Duinrell]({{ site.baseurl }}/duinrell/) guide, which is now getting a little old. Maybe when I get round to writing about our 2025 trip...
-
-## More Netherlands 24 posts
-
----
-
-Further posts from our trip to the Netherlands in 2024
-
-* [Cycling in Amersfoort]({{ site.baseurl }}/2025/07/07/netherlands-24-cycling-in-amersfoort/)
-* [Riding the F28 fast route to Utrecht]({{ site.baseurl }}/2025/07/12/netherlands-24-riding-the-f28-fast-route-to-utrecht/)
-* [Bosbad Amersfoort, an outdoor swimming pool in the forest]({{ site.baseurl }}/2025/07/16/netherlands-24-bosbad-amersfoort-an-outdoor-swimming-pool-in-the-forest/)
-* [In Utrecht again, visiting DOMunder and back via the Dafne Schippers Bridge]({{ site.baseurl }}/2025/08/06/netherlands-24-in-utrecht-again-visiting-domunder-and-back-via-the-dafne-schippers-bridge/)
-* [A wander along the Eem to Koppelpoort and a visit to the Mondriaanhuis]({{ site.baseurl }}/2025/08/16/netherlands-24-a-wander-along-the-eem-to-koppelpoort-and-a-visit-to-the-mondriaanhuis/)
-* [Riding to the Nationaal Militair Museum]({{ site.baseurl }}/2025/08/23/netherlands-24-riding-to-the-nationaal-militair-museum/)
-* [Back at Duinrell]({{ site.baseurl }}/2025/08/28/netherlands-24-back-at-duinrell/)
-* [Riding around Wassenaar]({{ site.baseurl }}/2025/09/06/netherlands-24-riding-around-wassenaar/)
-* [Riding from Duinrell to Leiden]({{ site.baseurl }}/2025/09/13/netherlands-24-riding-from-duinrell-to-leiden/)
-* [Riding to the Burgemeester Waaijerbrug bridge]({{ site.baseurl }}/2025/09/27/netherlands-24-riding-to-the-burgemeester-waaijerbrug-bridge/)
-* [Riding to Den Haag and Scheveningen via Madurodam]({{ site.baseurl }}/2025/10/04/netherlands-24-riding-to-den-haag-and-scheveningen-via-madurodam/)
-* [Loop ride from Duinrell to Katwijk]({{ site.baseurl }}/2025/10/12/netherlands-24-loop-ride-from-duinrell-to-katwijk/)
-* [Loop ride from Duinrell to Voorburg via Huis ten Bosch]({{ site.baseurl }}/2025/10/17/netherlands-24-loop-ride-from-duinrell-to-voorburg-via-huis-ten-bosch/)
