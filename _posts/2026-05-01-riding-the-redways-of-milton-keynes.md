@@ -23,10 +23,6 @@ Originally starting as the largest of a number of proposed new towns in the 1960
 
 In addition to the amount of fantastic green spaces, the city has some unique features you don't typically see in the UK. It's organised around a grid system and has extensive grade separation between motor traffic and active travel.
 
-While I've read and watched plenty about Milton Keynes in the past, I still ended up going down a YouTube rabbit hole before our trip. If you too would like to know more about the history of Milton Keynes, I recommend watching this informative video, telling the story by the people who were part of the Development Corporation.
-
-[![YouTube video](https://img.youtube.com/vi/gKgi6V-oe4E/hqdefault.jpg)](https://www.youtube.com/watch?v=gKgi6V-oe4E)
-
 ## Milton Keynes Centre
 
 For our night in Milton Keynes, we'd arranged to stay at the Premier Inn in the Theatre District. This is centrally located, unsurprisingly near Milton Keynes Theatre, which sits between central shopping area centre:mk and Xscape Milton Keynes, a huge leisure complex.
