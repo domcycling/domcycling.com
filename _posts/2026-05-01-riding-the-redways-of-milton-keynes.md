@@ -1,8 +1,10 @@
 ---
 categories:
+- Center Parcs
 - Cycle infrastructure
 - Cycle rides
 - Cycling
+- Series
 - United Kingdom
 date: 2026-05-01 21:02:07 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2026-05-01-riding-the-redways-of-milton-keynes/img_1062.webp

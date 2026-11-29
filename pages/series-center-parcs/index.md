@@ -9,4 +9,4 @@ For years, we'd wondered whether a Center Parcs break was worth the high prices.
 
 Each of these posts covers what a Center Parcs break is like, from the Subtropical Swimming Paradise and the food and drink to the activities on offer, with a focus on cycling around the villages, which are largely car free.
 
-As well as what's on site, I managed to get off-site and explore the area around Woburn Forest by bike, riding [a short loop]({{ site.baseurl }}/2026/05/31/short-ride-outside-center-parcs-woburn-forest/) and a longer ride to [Bletchley Park]({{ site.baseurl }}/2026/07/12/riding-from-center-parcs-woburn-forest-to-bletchley-park/).
+As well as what's on site, I managed to get off-site and explore by bike. Staying in Milton Keynes the night before our Woburn Forest trip, I took the chance to ride [the Redways]({{ site.baseurl }}/2026/05/01/riding-the-redways-of-milton-keynes/), and from Woburn Forest I rode [a short loop]({{ site.baseurl }}/2026/05/31/short-ride-outside-center-parcs-woburn-forest/) and a longer ride to [Bletchley Park]({{ site.baseurl }}/2026/07/12/riding-from-center-parcs-woburn-forest-to-bletchley-park/).
