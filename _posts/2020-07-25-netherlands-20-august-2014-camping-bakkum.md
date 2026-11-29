@@ -165,5 +165,3 @@ Soon the day was over and we were on the tram back to the Olympic Stadium to col
 ![](https://f000.backblazeb2.com/file/domcycling/2020-07-25-netherlands-20-august-2014-camping-bakkum/dsc_2406-1.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2020-07-25-netherlands-20-august-2014-camping-bakkum/dsc_2419-1.webp){: loading="lazy"}
 </div>
-
-Back to part 5 - [August 2014 (Camping Geversduin)]({{ site.baseurl }}/2020/07/18/netherlands-20-august-2014-camping-geversduin/) | Next to part 7 - [August 2014 (Duinrell)]({{ site.baseurl }}/2020/07/27/netherlands-20-august-2014-duinrell/)

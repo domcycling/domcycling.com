@@ -79,5 +79,3 @@ While Bovenkarspel might not be the most exciting place to visit, either as a h
 ![](https://f000.backblazeb2.com/file/domcycling/2018-06-30-netherlands-18-around-bovenkarspel/20180531_172058.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2018-06-30-netherlands-18-around-bovenkarspel/20180531_172205.webp){: loading="lazy"}
 </div>
-
-Next to part 2 – [The route to Enkhuizen]({{ site.baseurl }}/2018/07/01/netherlands-18-the-route-to-enkhuizen/)

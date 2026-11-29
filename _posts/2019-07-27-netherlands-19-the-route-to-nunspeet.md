@@ -86,8 +86,6 @@ We carried on along the cycle route, passing over the odd bridge here and there.
 
 <div class="embed"><a class="embed-hold" href="https://www.google.co.uk/maps/d/u/0/embed?mid=1lD3YL_uSM2aBHcGf5bj0HuAZzamVdeNH"><span class="embed-hold-label">Show map</span><span class="embed-hold-note">Google Maps may set cookies</span></a></div>
 
-Next to part 2 – [The route to Harderwijk]({{ site.baseurl }}/2019/07/31/netherlands-19-the-route-to-harderwijk/)
-
 <div class="gallery" markdown="1">
 ![](https://f000.backblazeb2.com/file/domcycling/2019-07-27-netherlands-19-the-route-to-nunspeet/20190527_132453.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2019-07-27-netherlands-19-the-route-to-nunspeet/20190527_132607.webp){: loading="lazy"}
@@ -166,5 +164,3 @@ Next to part 2 – [The route to Harderwijk]({{ site.baseurl }}/2019/07/31/neth
 ![](https://f000.backblazeb2.com/file/domcycling/2019-07-27-netherlands-19-the-route-to-nunspeet/20190527_165949.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2019-07-27-netherlands-19-the-route-to-nunspeet/20190527_170033.webp){: loading="lazy"}
 </div>
-
-Next to part 2 – [The route to Harderwijk]({{ site.baseurl }}/2019/07/31/netherlands-19-the-route-to-harderwijk/)

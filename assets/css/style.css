@@ -581,6 +581,15 @@ a.video:hover::after { background-color: #e00; }
 .post-nav-title { font-family: var(--heading); color: var(--text); }
 .post-nav a:hover .post-nav-title { color: var(--accent); }
 
+.series-nav .post-nav { margin-bottom: 0; }
+.series-list { margin-top: 24px; font-family: var(--heading); }
+.series-list summary { color: var(--muted); cursor: pointer; font-size: .85rem; letter-spacing: .04em; text-transform: uppercase; }
+.series-list summary:hover { color: var(--accent); }
+.series-list ol { margin: 12px 0; padding-left: 1.5em; }
+.series-list li { margin: 4px 0; }
+.series-list li[aria-current="page"] { color: var(--text); }
+.series-list p { margin: 0; font-size: .85rem; }
+
 /* ---------- Archive, topics ---------- */
 
 .page-header { max-width: var(--measure); margin: 0 auto 28px; }

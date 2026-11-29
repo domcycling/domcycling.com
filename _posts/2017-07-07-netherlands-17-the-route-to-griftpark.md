@@ -77,7 +77,3 @@ After our ice creams, we headed back towards Amsterdamsestraatweg and back to o
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-07-netherlands-17-the-route-to-griftpark/dsc_0635.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-07-netherlands-17-the-route-to-griftpark/dsc_0638-e1672174989830.webp){: loading="lazy"}
 </div>
-
-Back to part 4 - [Around Utrecht centre]({{ site.baseurl }}/2017/07/02/netherlands-17-around-utrecht-centre/)
-
-Next to part 6 - [Around Amsterdamsestraatweg]({{ site.baseurl }}/2017/07/20/netherlands-17-around-amsterdamsestraatweg/)

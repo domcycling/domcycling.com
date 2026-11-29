@@ -114,7 +114,3 @@ After a very pleasant day, we headed back to the station and back to our holiday
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-08-netherlands-18-a-day-out-in-hoorn/20180601_173418.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-08-netherlands-18-a-day-out-in-hoorn/20180601_174113.webp){: loading="lazy"}
 </div>
-
-Back to part 4 – [A day out in Amsterdam]({{ site.baseurl }}/2018/07/06/netherlands-18-a-day-out-in-amsterdam/)
-
-Next to part 6 – [A ride on Houtribdijk]({{ site.baseurl }}/2018/07/09/netherlands-18-a-ride-on-houtribdijk/)

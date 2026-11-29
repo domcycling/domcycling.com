@@ -124,5 +124,3 @@ That was almost the end of our stay at Camping Geversduin. After another evening
 ![](https://f000.backblazeb2.com/file/domcycling/2020-07-18-netherlands-20-august-2014-camping-geversduin/dsc_2183-1.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2020-07-18-netherlands-20-august-2014-camping-geversduin/dsc_2182-1.webp){: loading="lazy"}
 </div>
-
-Back to part 4 - [June 2014]({{ site.baseurl }}/2020/07/13/netherlands-20-june-2014/) | Next to part 6 - [August 2014 (Camping Bakkum)]({{ site.baseurl }}/2020/07/25/netherlands-20-august-2014-camping-bakkum/)

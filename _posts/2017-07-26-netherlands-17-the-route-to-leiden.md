@@ -168,5 +168,3 @@ Soon, we were back in Duinrell. After a very enjoyable day out in Leiden and rid
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-26-netherlands-17-the-route-to-leiden/dsc_1416.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-26-netherlands-17-the-route-to-leiden/dsc_1418.webp){: loading="lazy"}
 </div>
-
-Back to part part 8 - [The route to Stoomtrein Katwijk Leiden]({{ site.baseurl }}/2017/07/24/netherlands-17-the-route-to-stoomtrein-katwijk-leiden/)

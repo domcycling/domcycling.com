@@ -95,7 +95,3 @@ After spending most of the day at the beach, we headed back along the same route
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-22-netherlands-17-the-route-to-wassenaarse-slag/dsc_1061.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-22-netherlands-17-the-route-to-wassenaarse-slag/dsc_1065.webp){: loading="lazy"}
 </div>
-
-Back to part 6 - [Around Amsterdamsestraatweg]({{ site.baseurl }}/2017/07/20/netherlands-17-around-amsterdamsestraatweg/)
-
-Next to part 8 - [The route to Stoomtrein Katwijk Leiden]({{ site.baseurl }}/2017/07/24/netherlands-17-the-route-to-stoomtrein-katwijk-leiden/)

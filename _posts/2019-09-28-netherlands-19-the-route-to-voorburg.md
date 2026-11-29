@@ -283,7 +283,3 @@ It's infrastructure like this that enables people to live vastly different lives
 ![](https://f000.backblazeb2.com/file/domcycling/2019-09-28-netherlands-19-the-route-to-voorburg/20190603_174727.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2019-09-28-netherlands-19-the-route-to-voorburg/20190603_174859.webp){: loading="lazy"}
 </div>
-
-Back to part 3 – [Utrecht revisited]({{ site.baseurl }}/2019/08/31/netherlands-19-utrecht-revisited/)
-
-Next to part 5 – [The route to Delft]({{ site.baseurl }}/2019/11/02/netherlands-19-the-route-to-delft/)

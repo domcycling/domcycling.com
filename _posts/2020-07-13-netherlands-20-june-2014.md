@@ -211,5 +211,3 @@ Delft is somewhere we definitely want to see more of. Last year, I said maybe in
 ![](https://f000.backblazeb2.com/file/domcycling/2020-07-13-netherlands-20-june-2014/dsc_1342.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2020-07-13-netherlands-20-june-2014/dsc_1344.webp){: loading="lazy"}
 </div>
-
-Back to part 3 - [2013]({{ site.baseurl }}/2020/06/29/netherlands-20-2013/) | Next to part 5 - [August 2014 (Camping Geversduin)]({{ site.baseurl }}/2020/07/18/netherlands-20-august-2014-camping-geversduin/)

@@ -185,7 +185,3 @@ We had a fantastic day at Madurodam, and ride there and back were pretty good to
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-15-netherlands-18-the-route-to-madurodam/20180604_180551.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-15-netherlands-18-the-route-to-madurodam/20180604_181028.webp){: loading="lazy"}
 </div>
-
-Back to part 6 – [A ride on the Houtribdijk]({{ site.baseurl }}/2018/07/09/netherlands-18-a-ride-on-the-houtribdijk/)
-
-Next to part 8 – [The route to Wassenaarse Slag]({{ site.baseurl }}/2018/07/17/netherlands-18-the-route-to-wassenaarse-slag/)
