@@ -75,21 +75,59 @@ Meeting at the shop where the bike tour would begin, which was located behind Li
 
 Once all of our group arrived, we set off, initially along the riverfront and then made our way up into Alfama. This was our first taste of dealing with the steep gradients on the e-bikes and we were pleasantly by just how easy the e-bikes made it. Given we would be going up some pretty steep hills, it wasn't necessary to go higher than the lowest two assist modes.
 
+![Riding on Cruzes da Sé, towards Lisbon Cathedral](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6445.webp){: loading="lazy"}
+
 Riding through Alfama, fairly close to our Airbnb apartment, we made our way on the winding streets towards Graça. As I mentioned, on these old streets, there wasn't anything in the way of cycling infrastructure, but fortunately, traffic levels were really low.
 
 We made our way up to the Miradouro da Senhora do Monte viewpoint, where we parked the bikes and stopped for a cool drink, admire the view and take some photos. From here, there was fantastic views across the city and north out to the greater Lisbon region.
 
+![Stopping for a photo at Miradouro da Senhora do Monte](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6483.webp){: loading="lazy"}
+
 Setting off again, we made our way down the hill and onto Avenida General Roçadas. From there, we took a few turnings and started ascending up to the next viewpoint, Miradouro da Penha de França. We stopped again for a short break to enjoy the view, before setting off again, back down the hill.
+
+![Riding up Rua Marques da Silva](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6519.webp){: loading="lazy"}
 
 Turning on to Avenida Almirante Reis, we got our first taste of some actual cycling infrastructure, though it wasn't the best. The cycle lanes were situated down the middle of the road, either side of the central reservation, with just small armadillos for protection. The armadillos can be easily driven over, so don't really act as a deterrent to people driving into the cycle lane.
 
-Things improved when we turned onto Avenida Guerra Junqueiro, where we were now riding in a wand-protected cycle lane, correctly positioned to the right of the general traffic lane and parked cars. Things improved again further along as it turned into a bidirectional cycle path, fully separated from the main carriageway. 
+![Cycle lane down the middle of the road on Avenida Almirante Reis](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6534.webp){: loading="lazy"}
+
+Things improved when we turned onto Avenida Guerra Junqueiro, where we were now riding in a wand-protected cycle lane, correctly positioned to the right of the general traffic lane and parked cars. Things improved again further along as it turned into a bidirectional cycle path, fully separated from the main carriageway.
+
+![Wand protected cycle lane on Avenida Guerra Junqueiro](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6545.webp){: loading="lazy"}
 
 We crossed the road at Praça de Londres, then made our way onto the small residential streets behind Church of Saint John of God. On these streets around Campo Pequeno, we made our way along a number of pedestrian priority streets, with signage not dissimilar to the Dutch woonerf (living street) signs. There was also designated cycle streets, with markings on the road and some modal filters. With high density, lots of greenery and shade, it looked like quite a pleasant neighbourhood.
 
+![Pedestrian priority on Rua Fernando Pedroso](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6555.webp){: loading="lazy"}
+
 We left the neighbourhood and made our way along Avenida Visconde de Valmor, where the cycling infrastructure continued. Arriving at Avenida da República, we crossed the road then continued along another bidirectional cycle path running down the middle of the street, separated from the main carriageway by parking and shaded by trees, which was very pleasant.
 
-Things continued in a similar vein as we turned onto Avenida Duque de Ávila, with more tree-lined bidirectional cycle paths. Contining along, Avenida Duque de Ávila turned into Augusto de Aguiar as we crossed a couple of junctions, while the cycle paths carried on. 
+![Bidirectional cycle path in the middle of Avenida da República](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6583.webp){: loading="lazy"}
+
+Things continued in a similar vein as we turned onto Avenida Duque de Ávila, with more tree-lined bidirectional cycle paths. As Avenida Duque de Ávila turned into Augusto de Aguiar as we crossed a couple of junctions, the cycle paths carried on.
+
+![Crossing the road on Avenida António Augusto de Aguiar](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6602.webp){: loading="lazy"}
+
+We turned off Augusto de Aguiar and onto Ponte Monsanto, an interesting looking wooden bridge that links the cycle path to Jardim Amália Rodrigues. We made our way through the gardens and stopped to enjoy views down to the river through Parque Eduardo VII, Praça Marquês de Pombal and Baixa.
+
+![Bridge over Rua Marquês de Fronteira](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6612.webp){: loading="lazy"}
+
+Leaving Jardim Amália Rodrigues, we crossed Alameda Cardeal Cerejeira made our way down through Parque Eduardo VII, stopping briefly at Pavilhão Carlos Lopes. This was first time in the park and were so impressed with the space and the amazing views.
+
+![Stopping for a selfie at Jardim Amália Rodrigues, in Parque Eduardo VII](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6622.webp){: loading="lazy"}
+
+We carried on to the bottom of the park to Praça Marquês de Pombal, where we slowly made our way across the roundabout. The traffic lights definitely favour motor traffic over people walking and cycling here. Once across, we continued onto the wide, tree-lined Avenida da Liberdade, which has cycle street markings, but is heavily dominated by motor traffic, both moving and parked.
+
+![Cycle street on Avenida da Liberdade](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6654.webp){: loading="lazy"}
+
+We spent a bit of time stuck behind traffic on Avenida da Liberdade as we made our way down to Baixa. We then stopped in Praça Dom Pedro IV, also known as Rossio as our guide told us some of the history of the square. We continued our way down to the river, via Rua da Prata, which is traffic free, except for trams and quite pleasant to cycle down.
+
+![Passing a tram on Rua da Prata](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6670.webp){: loading="lazy"}
+
+We made an obligatory stop at Praça do Comércio, because what tour would be complete without stopping there? We then turned left onto Avenida Infante Dom Henrique and made our way along the river, where there's a pretty decent bidirectional cycle path. We turned off and made our way back to the shop where we started.
+
+![Bidirectional cycle path on Avenida Infante Dom Henrique](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6685.webp){: loading="lazy"}
+
+We really enjoyed the bike tour. It was great to explore some areas of Lisbon we probably wouldn't have seen, and for me, it was great to see some of the cycling infrastructure in the city. Riding the e-bikes made climbing the hills so easy, they really do flatten those gradients!
 
 <div class="gallery" markdown="1">
 ![Riding on Rua do Jardim do Tabaco](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6434.webp){: loading="lazy"}
@@ -159,8 +197,8 @@ Things continued in a similar vein as we turned onto Avenida Duque de Ávila, wi
 ![Passing a tram on Rua da Prata](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6670.webp){: loading="lazy"}
 ![Waiting for a tram to pass on Rua da Prata](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6676.webp){: loading="lazy"}
 ![Arriving at Praça do Comércio](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6678.webp){: loading="lazy"}
-![Bidirectional cycle path on Largo de São Julião](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6685.webp){: loading="lazy"}
-![Bidirectional cycle path on Largo do Terreiro de Trigo](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6690.webp){: loading="lazy"}
+![Bidirectional cycle path on Avenida Infante Dom Henrique](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6685.webp){: loading="lazy"}
+![Bidirectional cycle path on Avenida Infante Dom Henrique](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6690.webp){: loading="lazy"}
 </div>
 
 ### Map
@@ -168,6 +206,20 @@ Things continued in a similar vein as we turned onto Avenida Duque de Ávila, wi
 <div class="embed embed-tour"><a class="embed-hold" href="https://www.komoot.com/tour/3406378795?share_token=aPQRGw7ziYo2LlgiCpkyuDyzdi9MYIE6kLmZupaUwpqpQ80fEz&amp;ref=profile" data-embed-src="https://www.komoot.com/tour/3406378795/embed?share_token=aPQRGw7ziYo2LlgiCpkyuDyzdi9MYIE6kLmZupaUwpqpQ80fEz&amp;layout=classic&amp;profile=1&amp;line=4f6814" data-embed-title="Route map on Komoot"><span class="embed-hold-label">Show route</span><span class="embed-hold-note">Komoot may set cookies</span></a></div>
 
 ## Gira bike share
+
+While looking at cycling options in Lisbon before our trip, I read about the city's Gira bike share and decided I must try it. As a tourist, bike shares can be a straightforward way of getting access to a bike, without the hassle of hiring one. This has worked out for me on previous trips in Paris, Berlin and Helsinki, so I was keen to give it a go.
+
+Gira is a docked bike share scheme, and unsurprisingly given Lisbon's topography, is made up of e-bikes. Access to the bikes is through the app, which posed the first challenge for tourists, as you can't technically register an account unless you have a Portugese tax code. Having read about other people having the same issue, it was possible to enter a random number instead.
+
+Like most bike shares, you need a subscription to use the bikes. There's multiple options for this, but only one is available to tourists, which is a day pass. This costs €2 a day and gives you free trips of up to 45 minutes, so appears to be good value. Though I was required to pay a €300 security deposit, which was refunded.
+
+In September 2026, a new version of the Gira app was released, which [no longer requires a €300 security deposit](https://theportugalbrief.pt/emel-new-gira-app-lisbon-bike-share-september-2026-300-euro-day-pass-deposit-dropped-points-scheme-ends/){: target="_blank"}. It's possible the requirement for a Portugese tax code has been removed too, but I'm unable to check.
+
+Our second visit to Belém seemed like a good time to try out the Gira bikes, so while the others headed for the tram, I set myself up with a day pass and headed off to find a Gira bike. Things didn't get off to a good start, the seat on the bike I hired kept slipping down and no amount of tightening of the seat clamp would secure it.
+
+I went off in search of another Gira bike at one of the other docking stations on the route. This didn't go well either. While I was able to find another dock with bikes, there was no way I could get my bike to dock in one of the free spaces at the docking station. This would become a sign of further issues to come.
+
+
 
 <div class="gallery" markdown="1">
 ![Riding along Cais do Gás](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_8551.webp){: loading="lazy"}
