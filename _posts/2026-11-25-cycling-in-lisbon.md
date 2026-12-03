@@ -8,27 +8,30 @@ categories:
 - Series
 - Travel
 date: 2026-11-25 10:00:00 +0000
+description: "What cycling in Lisbon is really like: cycle lanes, the Tagus riverside path, an e-bike tour of the seven hills and trying the Gira bike share."
 image: https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_6602.webp
 layout: post
 tags:
-- Almada
 - Alfama
 - Bairro Alto
 - Baixa
 - Belém
+- Bike share
 - Cais do Sodré
 - Carcavelos
-- Castelo de São Jorge
 - Chiado
 - Costa de Caparica
 - EuroVelo
 - Gira
 - Graça
+- infrastructure
 - Tagus
 title: 'Lisbon 26: Cycling in Lisbon'
 ---
 
 As I mentioned in [Two weeks in Lisbon]({{ site.baseurl }}/2026/11/22/two-weeks-in-lisbon/), I wasn't expecting much from Lisbon in terms of cycling, based on what my research had told me before the trip. So, based on that, I wasn't planning to do much cycling. While that did turn out to be true, I was surprised by some of what I saw for cycling in the city.
+
+## Cycling infrastructure in Lisbon
 
 It's fair to say, if you're in the old town, you probably won't see much in the way of cycling infrastructure. The steep, narrow streets that make up some of the older areas of the city, like Alfama, Chiado and Bairro Alto, aren't particularly well suited to having dedicated cycling infrastructure. Though if you go down to Baixa, there's a north to south route, taking you from Praça do Comércio to Praça da Figueira and beyond.
 
@@ -63,7 +66,7 @@ In terms of cycling culture, I have to say I didn't see a great deal of evidence
 ![Parked bike tour bikes on Rua da Alfândega](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_8838.webp){: loading="lazy"}
 </div>
 
-## The Seven Hills of Lisbon by e-Bike
+## Seven Hills of Lisbon by e-Bike tour
 
 Whenever we go somewhere new, we often like to get ourselves on an organised bike tour, if we can. It's a great way to get your bearings and helps with getting about for the rest of the trip. This is something we've done with Fat Tire Bike Tours in [Berlin]({{ site.baseurl }}/2025/02/26/berlin-23-fat-tire-tour-of-berlin/) and in [Paris]({{ site.baseurl }}/2025/05/31/paris-24-fat-tire-tour-of-paris/).
 
@@ -291,3 +294,10 @@ If I return to Lisbon, I'd consider using Lime or Bolt dockless bikes, or possib
 ![Gira docking station with no functional docking points at Praça Martim Moniz](https://f000.backblazeb2.com/file/domcycling/2026-11-25-cycling-in-lisbon/img_9029.webp){: loading="lazy"}
 </div>
 
+## Final thoughts
+
+Before our trip, my expectations were pretty low for cycling in Lisbon, so it was good to see some of the positive work that's been done in the city to improve things. It was fantastic to get a taste of cycling in the city on the e-bike tour, while also getting to explore more of Lisbon.
+
+It's clear there's still a lot of work to be done, both to make cycling a real option for most people and to provide a docked bike share that functions well enough to rely on. It'd be great to return in the future and see how things evolve.
+
+If you plan to visit Lisbon, I can highly recommend exploring on an e-bike tour. You could even hire a bike, but avoid Gira!
