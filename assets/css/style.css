@@ -561,6 +561,9 @@ a.video::after {
 }
 a.video:hover::after { background-color: #e00; }
 .video-frame { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; margin: 0; }
+/* Shorts are vertical: narrower, centred, and 9:16. */
+a.video.short, .video-frame.short { max-width: 340px; margin-left: auto; margin-right: auto; }
+a.video.short img, .video-frame.short { aspect-ratio: 9 / 16; }
 
 .back-to-top { margin: 32px 0 0; font-family: var(--heading); font-size: .75rem; letter-spacing: .04em; text-align: right; text-transform: uppercase; }
 .back-to-top a { color: var(--muted); font-weight: 400; }
