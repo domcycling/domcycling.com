@@ -64,6 +64,8 @@ navigation:
     url: /series/netherlands-25/
   - title: Lisbon 26
     url: /series/lisbon-26/
+  - title: Center Parcs
+    url: /series/center-parcs/
 - title: Locations
   children:
   - title: Bath

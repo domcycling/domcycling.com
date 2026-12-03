@@ -167,5 +167,3 @@ Riding back to Houlgate meant following the route we came, across one of the two
 ![](https://f000.backblazeb2.com/file/domcycling/2020-08-14-france-19-dives-sur-mer-and-cabourg/20190825_181946.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2020-08-14-france-19-dives-sur-mer-and-cabourg/20190825_182539.webp){: loading="lazy"}
 </div>
-
-Back to part 1 - [Camping Village La Vallée and Houlgate]({{ site.baseurl }}/2020/08/05/france-19-camping-village-la-vallee-and-houlgate/)

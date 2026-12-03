@@ -128,7 +128,3 @@ Despite the less than brilliant weather, we had a very enjoyable ride to Middelb
 ![](https://f000.backblazeb2.com/file/domcycling/2016-06-17-netherlands-16-the-route-to-middelburg/dsc_8188.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2016-06-17-netherlands-16-the-route-to-middelburg/dsc_8191.webp){: loading="lazy"}
 </div>
-
-Back to part 2 – [Around Vlissingen]({{ site.baseurl }}/2016/06/16/netherlands-16-around-vlissingen/)
-
-Next to part 4 – [The route to Katwijk aan Zee]({{ site.baseurl }}/2016/06/18/netherlands-16-the-route-to-katwijk-aan-zee/)

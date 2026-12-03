@@ -131,12 +131,3 @@ I expect the convenience of the ferry service has a massive impact on the number
 That's the end of [Helsinki 23]({{ site.baseurl }}/category/series/helsinki-23/) series of posts. We left Helsinki on the Friday and made our way to Berlin for the second leg of our holiday. The contrast of the rather sleepy and very clean Helsinki and the bustling and often scruffy Berlin couldn't have been greater.
 
 While I covered my trip to Berlin the [Germany 22]({{ site.baseurl }}/category/series/germany-22/) series, there was plenty more to see and do and write about. So at some point soon, I'll get round to starting on that. So see you soon!
-
-## More Helsinki 23 posts
-
-* [Cycling in Helsinki]({{ site.baseurl }}/2024/05/14/helsinki-23-cycling-in-helsinki/)
-* [Riding Baana, the start of a 150 km planned cycle network]({{ site.baseurl }}/2024/06/13/helsinki-23-riding-baana-the-start-of-a-150-km-planned-cycle-network/)
-* [Boat trip to Suomenlinna]({{ site.baseurl }}/2024/06/15/helsinki-23-boat-trip-to-suomenlinna/)
-* [Alvar Aalto’s National Pensions Institute]({{ site.baseurl }}/2024/06/25/helsinki-23-alvar-aaltos-national-pensions-institute/)
-* [Oodi Helsinki Central Library]({{ site.baseurl }}/2024/06/28/helsinki-23-oodi-helsinki-central-library/)
-* [Public Transport in Helsinki]({{ site.baseurl }}/2024/07/13/helsinki-23-public-transport-in-helsinki/)

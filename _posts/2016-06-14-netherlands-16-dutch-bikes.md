@@ -99,5 +99,3 @@ Most of these are from on the street, but a few are from the following bike shop
 ![](https://f000.backblazeb2.com/file/domcycling/2016-06-14-netherlands-16-dutch-bikes/p1160632.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2016-06-14-netherlands-16-dutch-bikes/p1160633.webp){: loading="lazy"}
 </div>
-
-Next to part 2 – [Around Vlissingen]({{ site.baseurl }}/2016/06/16/netherlands-16-around-vlissingen/)

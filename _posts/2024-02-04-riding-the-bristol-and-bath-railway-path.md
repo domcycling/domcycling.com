@@ -312,9 +312,3 @@ While either ends of the route in Bristol and Bath may leave a little something 
 ## Map
 
 <div class="embed"><a class="embed-hold" href="https://www.google.com/maps/d/u/6/embed?mid=18Ea4G8x9YxV15OK77Lq_5R7xzsTKhqc&amp;ehbc=2E312F"><span class="embed-hold-label">Show map</span><span class="embed-hold-note">Google Maps may set cookies</span></a></div>
-
-## More Somerset 23 posts
-
-* [Cycling in Bath]({{ site.baseurl }}/2024/01/05/cycling-in-bath/)
-* [Riding the Bath Two Tunnels Greenway]({{ site.baseurl }}/2024/01/17/riding-the-bath-two-tunnels-greenway/)
-* [Riding the Bristol and Bath Railway Path]({{ site.baseurl }}/2024/02/04/riding-the-bristol-and-bath-railway-path/)

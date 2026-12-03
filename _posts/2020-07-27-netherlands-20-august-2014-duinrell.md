@@ -68,5 +68,3 @@ There will be another trip to Duinrell with friends and family and we'll arrange
 ![](https://f000.backblazeb2.com/file/domcycling/2020-07-27-netherlands-20-august-2014-duinrell/dsc_2574-1.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2020-07-27-netherlands-20-august-2014-duinrell/dsc_2579-1.webp){: loading="lazy"}
 </div>
-
-Back to part 6 - [August 2014 (Camping Bakkum)]({{ site.baseurl }}/2020/07/25/netherlands-20-august-2014-camping-bakkum/)

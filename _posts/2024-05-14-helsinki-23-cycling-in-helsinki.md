@@ -152,12 +152,3 @@ You also often see protected cycle paths switch to painted lanes on the approach
 On the whole, while there's definitely room for improvement, my experiences of cycling in Helsinki were largely positive. It would be great to return again sometime and explore further, maybe on a proper hire bike. I'll probably stick to summer though!
 
 I'll be back with more posts in the Finland 23 series, looking at Baana in more detail, public transport in the city and maybe architecture and public spaces. So check back soon.
-
-## More Helsinki 23 posts
-
-* [Cycling in Helsinki]({{ site.baseurl }}/2024/05/14/helsinki-23-cycling-in-helsinki/)
-* [Riding Baana, the start of a 150 km planned cycle network]({{ site.baseurl }}/2024/06/13/helsinki-23-riding-baana-the-start-of-a-150-km-planned-cycle-network/)
-* [Boat trip to Suomenlinna]({{ site.baseurl }}/2024/06/15/helsinki-23-boat-trip-to-suomenlinna/)
-* [Alvar Aalto’s National Pensions Institute]({{ site.baseurl }}/2024/06/25/helsinki-23-alvar-aaltos-national-pensions-institute/)
-* [Oodi Helsinki Central Library]({{ site.baseurl }}/2024/06/28/helsinki-23-oodi-helsinki-central-library/)
-* [Public Transport in Helsinki]({{ site.baseurl }}/2024/07/13/helsinki-23-public-transport-in-helsinki/)

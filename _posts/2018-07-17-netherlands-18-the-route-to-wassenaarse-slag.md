@@ -76,7 +76,3 @@ Read more about the [route to Wassenaarse Slag]({{ site.baseurl }}/2017/07/22/
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-17-netherlands-18-the-route-to-wassenaarse-slag/20180606_162610.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-17-netherlands-18-the-route-to-wassenaarse-slag/20180606_162748.webp){: loading="lazy"}
 </div>
-
-Back to part 7 – [The route to Madurodam]({{ site.baseurl }}/2018/07/15/netherlands-18-the-route-to-madurodam/)
-
-Next to part 9 – [Around Wassenaar]({{ site.baseurl }}/2018/07/20/netherlands-18-around-wassenaar/)

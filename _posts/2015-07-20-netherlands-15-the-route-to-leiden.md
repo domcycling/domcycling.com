@@ -75,5 +75,3 @@ After a lovely few hours spent wandering the streets, checking out the sights, e
 ![Crossing the Oude Rijn, with views of a windmill](https://f000.backblazeb2.com/file/domcycling/2015-07-20-netherlands-15-the-route-to-leiden/p1120369-e1608760890576.webp){: loading="lazy"}
 ![Me and the boys all on my Kona MinUte for the ride back](https://f000.backblazeb2.com/file/domcycling/2015-07-20-netherlands-15-the-route-to-leiden/p1120405-e1608760861614.webp){: loading="lazy"}
 </div>
-
-Back to part 3 - [Around Duinrell]({{ site.baseurl }}/2015/07/05/netherlands-15-around-duinrell/)

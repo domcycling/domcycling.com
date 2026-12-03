@@ -88,5 +88,3 @@ So the Dutch really do have options open to them and are able to choose the most
 
 ![P1160507](https://f000.backblazeb2.com/file/domcycling/2016-06-19-netherlands-16-5-myths-about-cycling-in-the-netherlands/p1160507.webp){: loading="lazy"}
 *Traffic backing up over a bridge near Leiden*
-
-Back to part 4 – [The route to Katwijk aan Zee]({{ site.baseurl }}/2016/06/18/netherlands-16-the-route-to-katwijk-aan-zee/)

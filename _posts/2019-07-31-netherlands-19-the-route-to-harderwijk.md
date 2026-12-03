@@ -144,8 +144,6 @@ Before too long, we arrived back at our holiday park, after having a fantastic d
 
 <div class="embed"><a class="embed-hold" href="https://www.google.co.uk/maps/d/u/0/embed?mid=1jzUVOPI1xEPpa6gy_GlzqxAg7gdYRdfC"><span class="embed-hold-label">Show map</span><span class="embed-hold-note">Google Maps may set cookies</span></a></div>
 
-Back to part 1 – [The route to Nunspeet]({{ site.baseurl }}/2019/07/27/netherlands-19-the-route-to-nunspeet/)
-
 <div class="gallery" markdown="1">
 ![](https://f000.backblazeb2.com/file/domcycling/2019-07-31-netherlands-19-the-route-to-harderwijk/20190528_141854.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2019-07-31-netherlands-19-the-route-to-harderwijk/20190528_141946.webp){: loading="lazy"}
@@ -263,7 +261,3 @@ Back to part 1 – [The route to Nunspeet]({{ site.baseurl }}/2019/07/27/nether
 ![](https://f000.backblazeb2.com/file/domcycling/2019-07-31-netherlands-19-the-route-to-harderwijk/20190528_200351.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2019-07-31-netherlands-19-the-route-to-harderwijk/20190528_200605.webp){: loading="lazy"}
 </div>
-
-Back to part 1 – [The route to Nunspeet]({{ site.baseurl }}/2019/07/27/netherlands-19-the-route-to-nunspeet/)
-
-Next to part 3 - [Utrecht revisited]({{ site.baseurl }}/2019/08/31/netherlands-19-utrecht-revisited/)

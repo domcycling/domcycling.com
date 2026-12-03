@@ -137,5 +137,3 @@ While during the holiday, we ended up exploring much further away (more on that 
 ![](https://f000.backblazeb2.com/file/domcycling/2020-08-05-france-19-camping-village-la-vallee-and-houlgate/20190828_184851.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2020-08-05-france-19-camping-village-la-vallee-and-houlgate/20190828_184919.webp){: loading="lazy"}
 </div>
-
-Next to part 2 - [Dives-sur-Mer and Cabourg]({{ site.baseurl }}/2020/08/14/france-19-dives-sur-mer-and-cabourg/)

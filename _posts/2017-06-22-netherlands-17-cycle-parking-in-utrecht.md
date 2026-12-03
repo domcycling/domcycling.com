@@ -99,5 +99,3 @@ Like nearly all Dutch cities, Utrecht has clearly had problems coping with the n
 ![On-street parking in the suburbs](https://f000.backblazeb2.com/file/domcycling/2017-06-22-netherlands-17-cycle-parking-in-utrecht/dsc_0684.webp){: loading="lazy"}
 ![On-street parking in the suburbs](https://f000.backblazeb2.com/file/domcycling/2017-06-22-netherlands-17-cycle-parking-in-utrecht/dsc_0690.webp){: loading="lazy"}
 </div>
-
-Next to part 2 – [The route to De Haar Castle]({{ site.baseurl }}/2017/06/24/netherlands-17-the-route-to-de-haar-castle/)

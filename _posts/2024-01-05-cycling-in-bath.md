@@ -162,9 +162,3 @@ It was a pleasure wandering the sunny streets of Bath, particularly as the eveni
 </div>
 
 Cycling in Bath gave us a taste for cycling in Somerset. During our week there, we'd end up venturing further afield, including riding the Bristol And Bath Railway Path and the Bath Two Tunnels Circuit, which I'll cover in future posts. But that's about it for the first post.
-
-## More Somerset 23 posts
-
-* [Cycling in Bath]({{ site.baseurl }}/2024/01/05/cycling-in-bath/)
-* [Riding the Bath Two Tunnels Greenway]({{ site.baseurl }}/2024/01/17/riding-the-bath-two-tunnels-greenway/)
-* [Riding the Bristol and Bath Railway Path]({{ site.baseurl }}/2024/02/04/riding-the-bristol-and-bath-railway-path/)

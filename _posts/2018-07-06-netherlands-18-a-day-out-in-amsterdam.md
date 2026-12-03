@@ -110,7 +110,3 @@ We boarded the train for Enkhuizen and headed back to our holiday home, after a
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-06-netherlands-18-a-day-out-in-amsterdam/20180530_185042.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-06-netherlands-18-a-day-out-in-amsterdam/20180530_221627.webp){: loading="lazy"}
 </div>
-
-Back to part 3 – [A day at the Zuiderzee Museum]({{ site.baseurl }}/2018/07/03/netherlands-18-a-day-at-the-zuiderzee-museum/)
-
-Next to part 5 – [A day out in Hoorn]({{ site.baseurl }}/2018/07/08/netherlands-18-a-day-out-in-hoorn/)

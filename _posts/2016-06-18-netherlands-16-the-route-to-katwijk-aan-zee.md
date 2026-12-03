@@ -135,7 +135,3 @@ As we approached Wassenaar, the Noordzee Route crossed the route to the beach a
 ![](https://f000.backblazeb2.com/file/domcycling/2016-06-18-netherlands-16-the-route-to-katwijk-aan-zee/dsc_8897.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2016-06-18-netherlands-16-the-route-to-katwijk-aan-zee/dsc_8899.webp){: loading="lazy"}
 </div>
-
-Back to part 3 – [The route to Middelburg]({{ site.baseurl }}/2016/06/17/netherlands-16-the-route-to-middelburg/)
-
-Next to part 5 – [5 myths about cycling in the Netherlands]({{ site.baseurl }}/2016/06/19/netherlands-16-5-myths-about-cycling-in-the-netherlands/)

@@ -164,25 +164,3 @@ We set off back into Haagse Bos and followed the route we came on. The weather w
 </div>
 
 <div class="embed embed-tour"><a class="embed-hold" href="https://www.komoot.com/tour/2710379971?share_token=a8Z4HMYeMdSqbosZXBc9yhbCVKXGfYzuzwxVCMxocy6gB6iASl&amp;ref=profile" data-embed-src="https://www.komoot.com/tour/2710379971/embed?share_token=a8Z4HMYeMdSqbosZXBc9yhbCVKXGfYzuzwxVCMxocy6gB6iASl&amp;layout=classic&amp;profile=1&amp;line=4f6814" data-embed-title="Route map on Komoot"><span class="embed-hold-label">Show route</span><span class="embed-hold-note">Komoot may set cookies</span></a></div>
-
-## More Netherlands 25 posts
-
----
-
-Further posts from our trip to the Netherlands in 2025
-
-* [Two weeks at Duinrell]({{ site.baseurl }}/2025/11/08/netherlands-25-two-weeks-at-duinrell/)
-* [Riding the Velostrada from Leiden to Den Haag]({{ site.baseurl }}/2025/11/15/netherlands-25-riding-the-velostrada-from-leiden-to-den-haag/)
-* [Evening ride to the beach at Wassenaarse Slag]({{ site.baseurl }}/2025/11/21/netherlands-25-evening-ride-to-the-beach-at-wassenaarse-slag/)
-* [Riding from Duinrell to Rotterdam]({{ site.baseurl }}/2025/11/30/netherlands-25-riding-from-duinrell-to-rotterdam/)
-* [Loop ride around Vlietland]({{ site.baseurl }}/2025/12/06/netherlands-25-loop-ride-around-vlietland/)
-* [Riding from Duinrell to Delft]({{ site.baseurl }}/2025/12/13/netherlands-25-riding-from-duinrell-to-delft/)
-* [Riding to Katwijk aan Zee for lunch]({{ site.baseurl }}/2025/12/20/netherlands-25-riding-to-katwijk-aan-zee-for-lunch/)
-* [Riding from Duinrell to Leiden]({{ site.baseurl }}/2025/12/27/netherlands-25-riding-from-duinrell-to-leiden/)
-* [A day trip to Amsterdam]({{ site.baseurl }}/2026/01/02/netherlands-25-a-day-trip-to-amsterdam/)
-* [More wandering in Leiden]({{ site.baseurl }}/2026/01/10/netherlands-25-more-wandering-in-leiden/)
-* [Loop ride from Duinrell to Scheveningen]({{ site.baseurl }}/2026/01/16/netherlands-25-loop-ride-from-duinrell-to-scheveningen/)
-* [Riding from Duinrell to Den Haag]({{ site.baseurl }}/2026/01/24/netherlands-25-riding-from-duinrell-to-den-haag/)
-* [Riding to Kunstmuseum Den Haag]({{ site.baseurl }}/2026/01/31/netherlands-25-riding-to-kunstmuseum-den-haag/)
-* [One final ride to Leiden]({{ site.baseurl }}/2026/02/07/netherlands-25-one-final-ride-to-leiden/)
-* [Visiting the Tij Observatory]({{ site.baseurl }}/2026/02/14/netherlands-25-visiting-the-tij-observatory/)

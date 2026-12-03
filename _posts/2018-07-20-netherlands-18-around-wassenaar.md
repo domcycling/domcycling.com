@@ -103,7 +103,3 @@ In addition to this, you see quite a few green Duinrell hire bikes around Wassen
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-20-netherlands-18-around-wassenaar/20180608_110344.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2018-07-20-netherlands-18-around-wassenaar/20180608_110521.webp){: loading="lazy"}
 </div>
-
-Back to part 8 – [The route to Wassenaarse Slag]({{ site.baseurl }}/2018/07/17/netherlands-18-the-route-to-wassenaarse-slag/)
-
-Next to part 10 – [The route to Zoetermeer]({{ site.baseurl }}/2018/07/26/netherlands-18-the-route-to-zoetermeer/)

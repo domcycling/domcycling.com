@@ -139,7 +139,3 @@ At the end of Croeselaan, it was a short ride through Daalsetunnel and I was b
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-02-netherlands-17-around-utrecht-centre/p1230400-e1672175507788.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2017-07-02-netherlands-17-around-utrecht-centre/p1230401-e1672175497269.webp){: loading="lazy"}
 </div>
-
-Back to part 3 - [Around Utrecht Centraal Station]({{ site.baseurl }}/2017/06/25/netherlands-17-around-utrecht-centraal-station/)
-
-Next to part 5 - [The route to Griftpark]({{ site.baseurl }}/2017/07/07/netherlands-17-the-route-to-griftpark/)

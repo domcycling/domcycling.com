@@ -312,7 +312,3 @@ It was great to go back to Utrecht to see what's changed since our last visit. I
 ![](https://f000.backblazeb2.com/file/domcycling/2019-08-31-netherlands-19-utrecht-revisited/20190530_163558.webp){: loading="lazy"}
 ![](https://f000.backblazeb2.com/file/domcycling/2019-08-31-netherlands-19-utrecht-revisited/20190530_163612.webp){: loading="lazy"}
 </div>
-
-Back to part 2 – [The route to Harderwijk]({{ site.baseurl }}/2019/07/31/netherlands-19-the-route-to-harderwijk/)
-
-Next to part 4 – [The route to Voorburg]({{ site.baseurl }}/2019/09/28/netherlands-19-the-route-to-voorburg/)
