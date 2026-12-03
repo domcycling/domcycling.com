@@ -49,16 +49,21 @@
   // ---- YouTube: the converter writes a linked thumbnail; play it in place. ----
   var YT_ID = /(?:youtube\.com\/watch\?(?:.*&)?v=|youtu\.be\/)([A-Za-z0-9_-]{11})/;
 
+  // Shorts play in a vertical player, and their thumbnail can be hosted anywhere.
+  var YT_SHORT = /youtube\.com\/shorts\/([A-Za-z0-9_-]{11})/;
+
   document.querySelectorAll(".post-content a[href]").forEach(function (link) {
     var img = link.querySelector("img");
-    var match = link.href.match(YT_ID);
-    if (!img || !match || link.children.length !== 1 || img.src.indexOf("img.youtube.com") === -1) return;
+    var short = link.href.match(YT_SHORT);
+    var match = short || link.href.match(YT_ID);
+    if (!img || !match || link.children.length !== 1 || (!short && img.src.indexOf("img.youtube.com") === -1)) return;
     link.classList.add("video");
+    if (short) link.classList.add("short");
     link.addEventListener("click", function (event) {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return; // let new-tab clicks through
       event.preventDefault();
       var frame = document.createElement("iframe");
-      frame.className = "video-frame";
+      frame.className = short ? "video-frame short" : "video-frame";
       frame.src = "https://www.youtube-nocookie.com/embed/" + match[1] + "?autoplay=1";
       frame.title = img.alt || "YouTube video";
       frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";

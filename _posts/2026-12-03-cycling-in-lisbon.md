@@ -72,6 +72,8 @@ Whenever we go somewhere new, we often like to get ourselves on an organised bik
 
 While I was fairly familiar with Lisbon, having been there previously, I hadn't actually explored much of the city. So getting on a bike tour early in our trip was high up the list, it was just a question of which one. Before our trip, I researched some options and not wanting to just ride along the river, I found a tour that'd explore more of the city.
 
+[![YouTube video](https://img.youtube.com/vi/2h0Fdrm2xpg/oardefault.jpg)](https://youtube.com/shorts/2h0Fdrm2xpg)
+
 Settling on [The Seven Hills of Lisbon by e-Bike](https://www.airbnb.co.uk/experiences/42197){:target="_blank"}, we arranged to go on the tour in the afternoon of our second full day in Lisbon. That might not have been the wisest of decisions, as it was pretty scorching, though thankfully, we'd at least be riding e-bikes.
 
 Meeting at the shop where the bike tour would begin, which was located behind Lisbon's Military Museum, we arrived and got sized up for appropriate e-bikes. All of the e-bikes were Scott Sub Tour bikes, which felt pretty robust and powerful, though you wouldn't want to be riding them without e-assist.
