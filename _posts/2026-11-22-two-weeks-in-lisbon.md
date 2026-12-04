@@ -189,7 +189,7 @@ This meant my experiences cycling in Lisbon largely consisted of an e-bike tour 
 ![Bidirectional cycle path on Avenida Duque de Ávila](https://f000.backblazeb2.com/file/domcycling/2026-11-22-two-weeks-in-lisbon/img_6588.webp){: loading="lazy"}
 *Bidirectional cycle path on Avenida Duque de Ávila*
 
-Having gone there with low expectations, I was pleasantly surprised by some of the cycling infrastructure in Lisbon, partly in some of the more modern parts of the city during the bike tour, but also riding along the river Belém. Something I'll come back to in further posts.
+Having gone there with low expectations, I was pleasantly surprised by some of the cycling infrastructure in Lisbon, partly in some of the more modern parts of the city during the bike tour, but also riding along the river Belém. Something I've since covered in [Cycling in Lisbon]({{ site.baseurl }}/2026/12/03/cycling-in-lisbon/).
 
 ![Riding along the river front on a Gira bike share bike](https://f000.backblazeb2.com/file/domcycling/2026-11-22-two-weeks-in-lisbon/img_8697.webp){: loading="lazy"}
 *Riding along the river front on a Gira bike share bike*
