@@ -6,7 +6,7 @@ date: 2015-11-04 20:24:16 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2015-11-04-trafford-cycle-forum-november-2015/dsc_2036.webp
 layout: post
 tags:
-- trafford
+- Trafford
 title: Trafford Cycle Forum - November 2015
 ---
 

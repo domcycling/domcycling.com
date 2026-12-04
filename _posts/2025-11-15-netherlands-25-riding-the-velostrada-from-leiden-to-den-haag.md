@@ -15,7 +15,6 @@ redirect_from:
 tags:
 - Den Haag
 - Leiden
-- The Hague
 - Velostrada
 - Voorschoten
 title: 'Netherlands 25: Riding the Velostrada from Leiden to Den Haag'

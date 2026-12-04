@@ -15,7 +15,7 @@ tags:
 - Delft
 - Den Haag
 - IJssalon Luciano
-- Katwijk
+- Katwijk aan Zee
 - Leiden
 - Lien's Kitchen
 - Pops American Diner
@@ -193,7 +193,7 @@ Again, it was a great spot to sit outside in the sunshine on a lovely pedestrian
 
 ## Out and about
 
-As you may expect, given the number of times we've stayed at Duinrell, we'd end up to many of the places we've been to before. In addition to the multiple trips to the beach at Wassenaarse Slag, we'd end up riding to [Delft]({{ site.baseurl }}/tag/delft/), as well as making repeated visits to [Katwijk]({{ site.baseurl }}/tag/katwijk/), [Leiden]({{ site.baseurl }}/tag/leiden/) and [Den Haag]({{ site.baseurl }}/tag/den-haag/).
+As you may expect, given the number of times we've stayed at Duinrell, we'd end up to many of the places we've been to before. In addition to the multiple trips to the beach at Wassenaarse Slag, we'd end up riding to [Delft]({{ site.baseurl }}/tag/delft/), as well as making repeated visits to [Katwijk]({{ site.baseurl }}/tag/katwijk-aan-zee/), [Leiden]({{ site.baseurl }}/tag/leiden/) and [Den Haag]({{ site.baseurl }}/tag/den-haag/).
 
 ![On the path through the woods at Kasteel de Wittenburg, on the way to Delft](https://f000.backblazeb2.com/file/domcycling/2025-11-08-netherlands-25-two-weeks-at-duinrell/img_2422.webp){: loading="lazy"}
 *On the path through the woods at Kasteel de Wittenburg, on the way to Delft*

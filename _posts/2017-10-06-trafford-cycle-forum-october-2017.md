@@ -6,7 +6,7 @@ date: 2017-10-06 07:38:59 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2017-10-06-trafford-cycle-forum-october-2017/dsc_2036.webp
 layout: post
 tags:
-- trafford
+- Trafford
 title: Trafford Cycle Forum – October 2017
 ---
 

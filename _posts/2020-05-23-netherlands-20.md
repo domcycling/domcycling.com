@@ -11,7 +11,6 @@ tags:
 - Amsterdam
 - Den Haag
 - Maastricht
-- The Hague
 title: Netherlands 20
 ---
 

@@ -7,9 +7,9 @@ image: https://f000.backblazeb2.com/file/domcycling/2018-11-09-trafford-civic-qu
 layout: post
 tags:
 - Civic Quarter
-- stretford
+- Stretford
 - Stretford Masterplan
-- trafford
+- Trafford
 - UA92
 title: Trafford Civic Quarter Masterplan
 ---

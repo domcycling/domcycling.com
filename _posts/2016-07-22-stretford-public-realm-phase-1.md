@@ -10,9 +10,9 @@ image: https://f000.backblazeb2.com/file/domcycling/2016-07-22-stretford-public-
 layout: post
 tags:
 - Cycling
-- infrastructure
-- stretford
-- trafford
+- Infrastructure
+- Stretford
+- Trafford
 title: Stretford public realm phase 1
 ---
 

@@ -12,7 +12,6 @@ tags:
 - Den Haag
 - Madurodam
 - Scheveningen
-- The Hague
 - Wassenaarse Slag
 title: 'Netherlands 15: Around The Hague'
 ---

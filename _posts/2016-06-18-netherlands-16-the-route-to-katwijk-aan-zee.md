@@ -9,7 +9,6 @@ image: https://f000.backblazeb2.com/file/domcycling/2016-06-18-netherlands-16-th
 layout: post
 tags:
 - Duinrell
-- Katwijk
 - Katwijk aan Zee
 - Wassenaar
 title: 'Netherlands 16: The route to Katwijk aan Zee'

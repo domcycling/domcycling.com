@@ -9,9 +9,9 @@ image: https://f000.backblazeb2.com/file/domcycling/2024-02-06-progress-on-kings
 layout: post
 tags:
 - Cycling
-- infrastructure
+- Infrastructure
 - Kingsway
-- stretford
+- Stretford
 title: Progress on Kingsway, Stretford - January 2024
 ---
 

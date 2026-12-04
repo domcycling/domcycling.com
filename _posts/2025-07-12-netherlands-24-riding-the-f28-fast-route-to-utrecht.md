@@ -13,7 +13,6 @@ tags:
 - Amersfoort
 - F28
 - Fast Cycle Route
-- Fast Route
 - Utrecht
 title: 'Netherlands 24: Riding the F28 fast route to Utrecht'
 description: "Riding the F28 fast cycle route from Amersfoort to Utrecht, and a wander round the city."

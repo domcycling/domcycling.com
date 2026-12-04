@@ -5,7 +5,7 @@ date: 2015-08-05 19:55:34 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2015-08-05-sky-ride-manchester-august-2015/p1090570-e1608762247956.webp
 layout: post
 tags:
-- critical mass
+- Critical Mass
 - Manchester
 title: Sky Ride Manchester - August 2015
 ---

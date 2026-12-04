@@ -13,7 +13,7 @@ tags:
 - Altrincham
 - Gorse Hill
 - Sale
-- stretford
+- Stretford
 - Timperley
 title: A56 pop-up cycle lanes and beyond (Part 2)
 ---

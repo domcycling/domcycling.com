@@ -16,7 +16,6 @@ tags:
 - NCN 6
 - NCN 62
 - NCN 82
-- TPT
 - Trans Pennine Trail
 title: Stretford to Stockport on the Mersey River Path and Fallowfield Loop
 description: "Cycling from Stretford to Stockport on the Mersey River Path and back on the Fallowfield Loop, largely traffic-free."

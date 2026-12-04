@@ -8,7 +8,7 @@ date: 2025-05-18 19:17:00 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2025-05-18-paris-24-wandering-round-parc-clichy-batignolles-martin-luther-king-and-up-the-arc-de-triomphe/20240526_182115.webp
 layout: post
 tags:
-- eiffel-tower
+- Eiffel Tower
 - Paris
 title: 'Paris 24: Wandering round Parc Clichy-Batignolles – Martin Luther King and
   up the Arc de Triomphe'

@@ -16,7 +16,6 @@ tags:
 - Den Haag
 - Grote Marktstraat
 - Haagse Bos
-- The Hague
 - Wassenaar
 title: 'Netherlands 25: Riding from Duinrell to Den Haag'
 description: "Cycling the 13 km from Duinrell to Den Haag, a wander round the city and the ride back."

@@ -7,7 +7,7 @@ date: 2021-01-17 17:18:01 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2021-01-17-stretford-mall-public-consultation-2021/stretford-high-street.webp
 layout: post
 tags:
-- stretford
+- Stretford
 - Stretford Masterplan
 title: Stretford Mall Public Consultation 2021
 ---

@@ -13,7 +13,6 @@ tags:
 - Berlin
 - Brandenburg Gate
 - Ku'damm
-- Kurfürstendamm
 - Potsdamer Platz
 title: 'Berlin 23: Riding around the Brandenburg Gate, Potsdamer Platz and Ku''damm'
 description: "Riding a Nextbike around Berlin to the Brandenburg Gate, Potsdamer Platz and Ku'damm."

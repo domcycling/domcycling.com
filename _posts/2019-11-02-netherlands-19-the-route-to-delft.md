@@ -10,7 +10,6 @@ layout: post
 tags:
 - Delft
 - Den Haag
-- The Hague
 title: 'Netherlands 19: The route to Delft'
 ---
 

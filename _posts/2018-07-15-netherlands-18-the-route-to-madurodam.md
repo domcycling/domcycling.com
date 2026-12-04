@@ -10,7 +10,6 @@ layout: post
 tags:
 - Den Haag
 - Madurodam
-- The Hague
 - Wassenaar
 title: 'Netherlands 18: The route to Madurodam'
 ---

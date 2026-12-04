@@ -8,10 +8,8 @@ date: 2017-08-09 16:22:42 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2017-08-09-metrolink-trafford-park-line-trafford-wharf-update/wharfside.webp
 layout: post
 tags:
-- MetrolinkTPL
-- TPL
-- trafford
 - Trafford Park Line
+- Trafford
 title: Metrolink Trafford Park Line - Trafford Wharf update
 ---
 

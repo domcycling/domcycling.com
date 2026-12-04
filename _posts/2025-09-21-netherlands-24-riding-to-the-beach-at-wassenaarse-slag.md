@@ -12,12 +12,11 @@ layout: post
 tags:
 - Beach
 - Beachclub BAIT
-- dunes
+- Dunes
 - Sea
 - Travel
 - Wassenaar
 - Wassenaarse Slag
-- Wassenaarseslag
 title: 'Netherlands 24: Riding to the beach at Wassenaarse Slag'
 description: "Two rides from Duinrell to the beach at Wassenaarse Slag, with photos, videos and the route."
 ---

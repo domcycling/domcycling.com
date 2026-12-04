@@ -14,7 +14,6 @@ tags:
 - Art
 - Art Museum
 - Den Haag
-- Kunstmuseum
 - Kunstmuseum Den Haag
 - Museum
 - Wassenaar

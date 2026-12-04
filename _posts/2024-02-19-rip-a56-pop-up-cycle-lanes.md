@@ -10,7 +10,7 @@ layout: post
 tags:
 - A56
 - A56 Pop-up Cycle Lanes
-- stretford
+- Stretford
 title: RIP A56 pop-up cycle lanes?
 ---
 

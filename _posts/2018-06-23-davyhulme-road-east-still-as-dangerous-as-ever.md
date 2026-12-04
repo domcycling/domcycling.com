@@ -9,8 +9,8 @@ layout: post
 redirect_from:
 - /2018/06/23/an-update-on-davyhulme-road-east/
 tags:
-- stretford
-- trafford
+- Stretford
+- Trafford
 title: Davyhulme Road East, still as dangerous as ever
 ---
 

@@ -12,7 +12,6 @@ redirect_from:
 tags:
 - Berlin
 - Kebab
-- Mustafa's
 - Mustafa's Gemüse Kebap
 - Tempelhof Airport
 - Tempelhofer Feld

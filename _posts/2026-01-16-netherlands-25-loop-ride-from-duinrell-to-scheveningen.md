@@ -12,7 +12,6 @@ layout: post
 tags:
 - Den Haag
 - Scheveningen
-- The Hague
 - Wassenaar
 title: 'Netherlands 25: Loop ride from Duinrell to Scheveningen'
 description: "A loop ride from Duinrell to the beach resort of Scheveningen on its fantastic cycle paths, with the route."

@@ -10,9 +10,9 @@ image: https://f000.backblazeb2.com/file/domcycling/2015-09-26-follow-up-stretfo
 layout: post
 tags:
 - Cycling
-- infrastructure
-- stretford
-- trafford
+- Infrastructure
+- Stretford
+- Trafford
 title: 'Follow up: Stretford public realm'
 ---
 

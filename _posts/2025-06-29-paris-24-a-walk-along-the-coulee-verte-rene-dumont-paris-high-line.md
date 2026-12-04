@@ -10,16 +10,13 @@ layout: post
 tags:
 - Bastille
 - Boulevard Vincent Auriol
-- Coulée Verte
 - Coulée verte René-Dumont
-- High Line
 - La Felicità
 - Paris
-- Promenade Plantée
 - Rue de Rivoli
 - Seine
 - Station F
-- street art
+- Street art
 title: 'Paris 24: A walk along the Coulée verte René-Dumont, Paris'' High Line'
 description: "Walking the Coulée verte René-Dumont, the elevated park known as Paris' High Line, with lunch at Station F."
 ---

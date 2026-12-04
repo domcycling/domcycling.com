@@ -14,7 +14,6 @@ tags:
 - Scheelhoek
 - Stellendam
 - Tij Observatory
-- Vogelobservatorium Tij
 title: 'Netherlands 25: Visiting the Tij Observatory'
 description: "A detour through Zeeland to the Scheelhoek nature reserve and the Tij Observatory in Stellendam."
 ---

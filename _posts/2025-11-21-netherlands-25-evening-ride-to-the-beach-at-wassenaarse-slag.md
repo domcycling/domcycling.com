@@ -14,7 +14,6 @@ redirect_from:
 - /2025/10/30/netherlands-25-evening-ride-to-the-beach-at-wassenaarse-slag/
 tags:
 - Wassenaarse Slag
-- Wassenaarseslag
 title: 'Netherlands 25: Evening ride to the beach at Wassenaarse Slag'
 description: "An evening ride from Duinrell to the beach at Wassenaarse Slag, with the sun setting over the sea."
 ---

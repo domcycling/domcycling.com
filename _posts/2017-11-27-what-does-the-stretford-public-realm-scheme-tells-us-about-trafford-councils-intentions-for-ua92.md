@@ -6,9 +6,9 @@ date: 2017-11-27 20:46:39 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2017-11-27-what-does-the-stretford-public-realm-scheme-tells-us-about-trafford-councils-intentions-for-ua92/20171123_080222.webp
 layout: post
 tags:
-- stretford
+- Stretford
 - Stretford Masterplan
-- trafford
+- Trafford
 - UA92
 title: What does the Stretford Public Realm scheme tells us about Trafford Council's
   intentions for UA92?

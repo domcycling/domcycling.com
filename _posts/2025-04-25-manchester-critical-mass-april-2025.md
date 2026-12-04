@@ -6,7 +6,7 @@ date: 2025-04-25 22:20:37 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2025-04-25-manchester-critical-mass-april-2025/20250425_1906392.webp
 layout: post
 tags:
-- critical mass
+- Critical Mass
 title: Manchester Critical Mass - April 2025
 description: "Photos from Manchester Critical Mass in April 2025, with two sound systems and a ride along the improved Deansgate."
 ---

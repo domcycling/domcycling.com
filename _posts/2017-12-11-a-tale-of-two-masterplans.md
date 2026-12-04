@@ -6,9 +6,9 @@ date: 2017-12-11 21:17:25 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2017-12-11-a-tale-of-two-masterplans/tale-of-two-masterplans.webp
 layout: post
 tags:
-- stretford
+- Stretford
 - Stretford Masterplan
-- trafford
+- Trafford
 - UA92
 title: A tale of two masterplans
 ---

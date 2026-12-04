@@ -14,7 +14,6 @@ tags:
 - Duinrell
 - Madurodam
 - Scheveningen
-- The Hague
 - Wassenaar
 title: 'Netherlands 24: Riding to Den Haag and Scheveningen via Madurodam'
 description: "Cycling from Duinrell to Madurodam, Den Haag and Scheveningen, with routes."

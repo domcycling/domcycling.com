@@ -7,7 +7,7 @@ image: https://f000.backblazeb2.com/file/domcycling/2015-10-18-brightening-up-so
 layout: post
 tags:
 - Caroline Daly
-- filtered permeability
+- Filtered permeability
 - Gorgeous Gorse Hill
 title: Brightening up some filtered permeability in Stretford
 ---

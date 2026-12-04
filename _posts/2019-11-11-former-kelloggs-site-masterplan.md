@@ -9,9 +9,9 @@ redirect_from:
 - /2019/11/11/former-kellogs-site-masterplan/
 tags:
 - Civic Quarter
-- stretford
+- Stretford
 - Stretford Masterplan
-- trafford
+- Trafford
 - UA92
 title: Former Kellogg's Site Masterplan
 ---

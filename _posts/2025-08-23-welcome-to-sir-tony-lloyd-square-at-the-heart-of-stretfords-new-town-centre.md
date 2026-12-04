@@ -7,7 +7,7 @@ date: 2025-08-23 17:13:39 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2025-08-23-welcome-to-sir-tony-lloyd-square-at-the-heart-of-stretfords-new-town-centre/img_4949.webp
 layout: post
 tags:
-- stretford
+- Stretford
 - Stretford Arndale
 - Stretford Mall
 - Stretford Town Centre

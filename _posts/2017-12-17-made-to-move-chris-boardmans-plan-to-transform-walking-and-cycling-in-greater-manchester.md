@@ -10,7 +10,7 @@ tags:
 - Chris Boardman
 - Greater Manchester
 - Made to Move
-- MetrolinkTPL
+- Trafford Park Line
 title: Made to Move - Chris Boardman's plan to transform walking and cycling in Greater
   Manchester
 ---

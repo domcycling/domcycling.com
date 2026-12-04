@@ -6,7 +6,7 @@ date: 2017-07-05 21:46:00 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2017-07-05-trafford-cycle-forum-technical-meeting-july-2017/dsc_20521-e1608762777788.webp
 layout: post
 tags:
-- trafford
+- Trafford
 title: Trafford Cycle Forum Technical Meeting – July 2017
 ---
 

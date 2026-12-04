@@ -13,8 +13,7 @@ tags:
 - Berlin
 - Berlin Wall
 - DDR
-- GDR
-- Stasi
+- Stasi Museum
 title: 'Berlin 23: DDR Museum'
 description: "A visit to the DDR Museum in Berlin, an interactive look at everyday life in East Germany."
 ---

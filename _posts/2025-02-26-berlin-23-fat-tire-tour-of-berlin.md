@@ -11,7 +11,7 @@ redirect_from:
 - /2025/02/26/germany-23-fat-tire-tour-of-berlin/
 tags:
 - Berlin
-- europe
+- Europe
 - Fat Tire Tours
 title: 'Berlin 23: Fat Tire Tour of Berlin'
 description: "A Fat Tire bike tour of Berlin, and why a bike tour is a great way to get to know a new city."

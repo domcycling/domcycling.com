@@ -6,9 +6,9 @@ date: 2018-02-21 19:27:33 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2018-02-21-save-turn-moss-lobby-of-trafford-council-meeting/20180221_1820321.webp
 layout: post
 tags:
-- stretford
+- Stretford
 - Stretford Masterplan
-- trafford
+- Trafford
 - Turn Moss
 - UA92
 title: Save Turn Moss - Lobby of Trafford Council meeting

@@ -8,9 +8,9 @@ image: https://f000.backblazeb2.com/file/domcycling/2017-04-25-rip-stretford-sub
 layout: post
 tags:
 - Cycling
-- infrastructure
-- stretford
-- trafford
+- Infrastructure
+- Stretford
+- Trafford
 title: RIP Stretford subways, and good luck to all who use the surface crossings
 ---
 

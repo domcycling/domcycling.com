@@ -7,7 +7,7 @@ date: 2021-04-03 10:11:55 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2021-04-03-stretford-arndale-late-80s-early-90s/20210402_235134.webp
 layout: post
 tags:
-- stretford
+- Stretford
 - Stretford Arndale
 - Stretford Mall
 title: Stretford Arndale late 80s / early 90s
