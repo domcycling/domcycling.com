@@ -8,10 +8,8 @@ date: 2015-06-21 20:30:03 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2015-06-21-save-trafford-wharf-and-promenade-park/img_20150621_150314-e1608760826257.webp
 layout: post
 tags:
-- MetrolinkTPL
-- TPL
-- trafford
 - Trafford Park Line
+- Trafford
 title: Save Trafford Wharf and Promenade Park
 ---
 

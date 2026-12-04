@@ -18,6 +18,7 @@ tags:
 - Koppelpoort
 - Mondriaanhuis
 title: 'Netherlands 24: A wander along the Eem to Koppelpoort and a visit to the Mondriaanhuis'
+description: "Exploring Amersfoort: De Nieuwe Stad, the River Eem, Koppelpoort and the Mondriaanhuis."
 ---
 
 Before arriving in Amersfoort, we'd spent some time looking for interesting things to see and do in the city. This included some of the more popular spots that Amersfoort is known for, as well as some less less common places.

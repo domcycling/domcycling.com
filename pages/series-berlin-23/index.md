@@ -3,6 +3,7 @@ category: Berlin 23
 layout: page
 permalink: /series/berlin-23/
 title: Berlin 23
+description: "Our 2023 summer trip to Berlin: the Wall memorial, museums, Tempelhofer Feld, Holzmarkt 25, a bike tour and rides on Nextbike."
 ---
 
 In the summer of 2023 after a week in [Helsinki]({{ site.baseurl }}/category/series/helsinki-23/), we arranged a transfer to Berlin for the second leg of our trip. Berlin is somewhere we'd been to as a couple, as part of an interrailing trip in 2008 and I'd [been there again in 2022]({{ site.baseurl }}/category/series/germany-22/), meeting up with a friend, with a plan to see the band Pavement play.

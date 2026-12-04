@@ -6,8 +6,8 @@ date: 2016-05-10 20:14:41 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2016-05-10-spin-manchester-2016/dsc_6739.webp
 layout: post
 tags:
-- festival
-- show
+- Festival
+- Show
 - Spin Manchester
 title: Spin Manchester 2016
 ---

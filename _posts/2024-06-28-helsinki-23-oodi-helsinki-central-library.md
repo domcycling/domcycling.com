@@ -13,7 +13,6 @@ redirect_from:
 tags:
 - Helsinki
 - Helsinki Central Library
-- Oodi
 - Oodi Library
 - Töölö library
 title: 'Helsinki 23: Oodi Helsinki Central Library'

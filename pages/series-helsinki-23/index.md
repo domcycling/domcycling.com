@@ -3,6 +3,7 @@ category: Helsinki 23
 layout: series
 permalink: /series/helsinki-23/
 title: Helsinki 23
+description: "A week in Helsinki: cycling the city and the Baana route, Suomenlinna, Alvar Aalto, the Oodi library and public transport."
 ---
 
 In something of a change from the usual Netherlands, in 2023 we arranged a two leg trip to the Finnish and German capitals for our summer holiday. We chose [Helsinki]({{ site.baseurl }}/tag/helsinki/) as we have friends who moved there a couple of years before, and we were keen to visit them.

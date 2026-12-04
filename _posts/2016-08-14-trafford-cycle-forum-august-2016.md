@@ -6,7 +6,7 @@ date: 2016-08-14 17:52:58 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2016-08-14-trafford-cycle-forum-august-2016/dsc_2036.webp
 layout: post
 tags:
-- trafford
+- Trafford
 title: Trafford Cycle Forum – August 2016
 ---
 

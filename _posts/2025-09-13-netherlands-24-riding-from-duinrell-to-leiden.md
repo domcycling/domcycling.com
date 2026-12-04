@@ -18,6 +18,7 @@ tags:
 - Wassenaar
 - Zijwatering Canal
 title: 'Netherlands 24: Riding from Duinrell to Leiden'
+description: "Cycling from Duinrell to Leiden, a wander round the historic university city and the ride back."
 ---
 
 No trip to Duinrell would be complete without a visit to the nearby city of Leiden, I'm pretty sure we've been here on every visit. I've written previously about our trips to Leiden in [2015]({{ site.baseurl }}/2015/07/20/netherlands-15-the-route-to-leiden/), [2017]({{ site.baseurl }}/2017/07/26/netherlands-17-the-route-to-leiden/) and [2022]({{ site.baseurl }}/2023/02/01/netherlands-22-the-route-to-leiden/), but there's always something different to see each time we come, so there's always room for another!

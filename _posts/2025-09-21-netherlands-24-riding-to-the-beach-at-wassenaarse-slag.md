@@ -12,13 +12,13 @@ layout: post
 tags:
 - Beach
 - Beachclub BAIT
-- dunes
+- Dunes
 - Sea
 - Travel
 - Wassenaar
 - Wassenaarse Slag
-- Wassenaarseslag
 title: 'Netherlands 24: Riding to the beach at Wassenaarse Slag'
+description: "Two rides from Duinrell to the beach at Wassenaarse Slag, with photos, videos and the route."
 ---
 
 Being just a short 15 minute ride from [Duinrell]({{ site.baseurl }}/category/duinrell/), the beach at Wassenaarse Slag is a must-visit for anyone staying at the holiday park. Certainly, when we're there, we make sure we save any sunny days for a trip to the beach.

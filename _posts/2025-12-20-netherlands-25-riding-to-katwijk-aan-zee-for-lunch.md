@@ -13,8 +13,9 @@ layout: post
 redirect_from:
 - /2025/11/27/netherlands-25-riding-to-katwijk-aan-zee-for-lunch/
 tags:
-- Katwijk
+- Katwijk aan Zee
 title: 'Netherlands 25: Riding to Katwijk aan Zee for lunch'
+description: "A ride across the dunes from Duinrell to Katwijk aan Zee for a birthday lunch by the beach."
 ---
 
 With a birthday in the group to celebrate, we arranged for lunch out at [Strandpaviljoen De Watering](https://strandpaviljoendewatering.nl/) in [Katwijk aan Zee]({{ site.baseurl }}/tag/katwijk-aan-zee/), overlooking the beach. Getting there would obviously involve getting on the bikes and enjoying the very pleasant ride across the dunes.

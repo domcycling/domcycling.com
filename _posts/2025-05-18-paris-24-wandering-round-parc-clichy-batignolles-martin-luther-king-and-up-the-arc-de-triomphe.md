@@ -8,10 +8,11 @@ date: 2025-05-18 19:17:00 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2025-05-18-paris-24-wandering-round-parc-clichy-batignolles-martin-luther-king-and-up-the-arc-de-triomphe/20240526_182115.webp
 layout: post
 tags:
-- eiffel-tower
+- Eiffel Tower
 - Paris
 title: 'Paris 24: Wandering round Parc Clichy-Batignolles – Martin Luther King and
   up the Arc de Triomphe'
+description: "Exploring Parc Clichy-Batignolles – Martin Luther King, a walk to Palais Garnier and up the Arc de Triomphe."
 ---
 
 After arriving in Paris and dumping our stuff at our Airbnb apartment, we were keen to get out and explore nearby. As I mentioned in the [first of the Paris 24 posts]({{ site.baseurl }}/2025/05/10/paris-24-cycling-in-paris/), we were staying in the 17th arrondissement in the north west of the city, in the Porte de Clichy neighbourhood, not far from the Périphérique.

@@ -9,7 +9,7 @@ redirect_from:
 - /2016/02/11/the-importance-of-good-design/
 tags:
 - Cycling
-- infrastructure
+- Infrastructure
 - Junction
 title: New TfGM cycleways and the importance of good junction design (Updated)
 ---

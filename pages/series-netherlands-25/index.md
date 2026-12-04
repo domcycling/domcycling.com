@@ -3,6 +3,7 @@ category: Netherlands 25
 layout: series
 permalink: /series/netherlands-25/
 title: Netherlands 25
+description: "Two weeks at Duinrell in 2025, with rides to Leiden, Den Haag, Delft, Rotterdam and the coast, plus a day in Amsterdam."
 ---
 
 In July 2025, we made our way to [Duinrell]({{ site.baseurl }}/category/duinrell/) for what would be our twelfth visit, meeting up with family, as we’d done in recent years. As before, we’d be staying in a [Eurocamp](https://www.eurocamp.co.uk/campsites/netherlands/south-holland/duinrell-campsite) holiday home, a Comfort XL and we’d be driving over with our bikes.

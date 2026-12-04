@@ -11,6 +11,7 @@ tags:
 - Fat Tire Tours
 - Paris
 title: 'Paris 24: Fat Tire Tour of Paris'
+description: "A Fat Tire night bike tour of Paris with a boat trip on the Seine, and how much has changed since 2008."
 ---
 
 After our [wander round Montmartre]({{ site.baseurl }}/2025/05/22/paris-24-a-day-in-montmartre/) in the morning, we were booked on a [Fat Tire Tours'](https://www.fattiretours.com/) night bike tour of Paris that evening, including a boat tour along the Seine part way through.

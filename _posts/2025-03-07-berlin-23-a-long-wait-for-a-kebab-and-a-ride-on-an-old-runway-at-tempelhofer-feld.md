@@ -12,12 +12,12 @@ redirect_from:
 tags:
 - Berlin
 - Kebab
-- Mustafa's
 - Mustafa's Gemüse Kebap
 - Tempelhof Airport
 - Tempelhofer Feld
 title: 'Berlin 23: A long wait for a kebab and a ride on an old runway at Tempelhofer
   Feld'
+description: "Queuing for Mustafa's Gemüse Kebap, then an evening ride on the old runway at Tempelhofer Feld in Berlin."
 ---
 
 Following an enjoyable afternoon riding round Berlin on a [Fat Tire Tour]({{ site.baseurl }}/2025/02/26/berlin-23-fat-tire-tour-of-berlin/), we were keen to find something to eat. While researching places to eat, we saw about Berlin's most famous kebab shop, [Mustafa's Gemüse Kebap](https://maps.app.goo.gl/6Dj7s5dNPuTrw1qq6). The only thing is, it's also famous for long queues.

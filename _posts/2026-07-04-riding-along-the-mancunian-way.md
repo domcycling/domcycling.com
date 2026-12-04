@@ -14,6 +14,7 @@ tags:
 - UMIST
 - University of Manchester
 title: Riding along the Mancunian Way
+description: "Cycling the Mancunian Way during a weekend closure, with a look at its past and possible future."
 ---
 
 While riding over Hulme's Horseshoe Bridge on a warm Saturday evening in June 2026, I was surprised to see a completely empty Mancunian Way.

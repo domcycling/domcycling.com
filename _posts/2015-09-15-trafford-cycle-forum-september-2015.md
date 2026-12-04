@@ -6,7 +6,7 @@ date: 2015-09-15 15:48:20 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2015-09-15-trafford-cycle-forum-september-2015/dsc_20521-e1608762777788.webp
 layout: post
 tags:
-- trafford
+- Trafford
 title: Trafford Cycle Forum - September 2015
 ---
 

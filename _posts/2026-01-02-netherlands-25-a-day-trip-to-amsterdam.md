@@ -20,6 +20,7 @@ tags:
 - Museumplein
 - Rijksmuseum
 title: 'Netherlands 25: A day trip to Amsterdam'
+description: "A day trip from Duinrell to Amsterdam by car and park and ride, with a wander round the city and De Pijp."
 ---
 
 We'd not been back to Amsterdam, since our [2022 trip to Zaandam]({{ site.baseurl }}/2023/04/10/netherlands-22-the-route-to-amsterdam/) and the others in our group had never been there, despite visiting the Netherlands multiple times, so we were definitely due a trip there.

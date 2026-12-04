@@ -16,6 +16,7 @@ tags:
 - Huis ten Bosch
 - Voorburg
 title: 'Netherlands 24: Loop ride from Duinrell to Voorburg via Huis ten Bosch'
+description: "A loop ride from Duinrell to Voorburg through Haagse Bos, passing the royal palace Huis ten Bosch."
 ---
 
 With a little free time on the final full day of our Netherlands 24 trip, I headed out on a ride to [Voorburg]({{ site.baseurl }}/tag/voorburg/), taking a route through Haagse Bos, stopping briefly at the Royal Palace 'Huis ten Bosch'.

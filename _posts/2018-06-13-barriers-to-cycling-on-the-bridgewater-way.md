@@ -8,8 +8,8 @@ image: https://f000.backblazeb2.com/file/domcycling/2018-06-13-barriers-to-cycli
 layout: post
 tags:
 - Bridgewater Way
-- stretford
-- trafford
+- Stretford
+- Trafford
 title: Barriers to cycling on the Bridgewater Way
 ---
 

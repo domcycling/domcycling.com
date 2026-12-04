@@ -13,9 +13,9 @@ tags:
 - Berlin
 - Berlin Wall
 - DDR
-- GDR
-- Stasi
+- Stasi Museum
 title: 'Berlin 23: DDR Museum'
+description: "A visit to the DDR Museum in Berlin, an interactive look at everyday life in East Germany."
 ---
 
 Keen to see more about the old DDR / GDR days during the Cold War, we decided to visit the [DDR Museum](https://www.ddr-museum.de/en). The museum describes itself as 'an interactive journey into the past' and one of the most visited museums in Berlin, covering everyday life from the Wall to the Stasi.

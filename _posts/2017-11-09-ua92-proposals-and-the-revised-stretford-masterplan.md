@@ -6,9 +6,9 @@ date: 2017-11-09 23:15:01 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2017-11-09-ua92-proposals-and-the-revised-stretford-masterplan/imgid128356503.webp
 layout: post
 tags:
-- stretford
+- Stretford
 - Stretford Masterplan
-- trafford
+- Trafford
 - UA92
 title: UA92 proposals and the revised Stretford Masterplan
 ---

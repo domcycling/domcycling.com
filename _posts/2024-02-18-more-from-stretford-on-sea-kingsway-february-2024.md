@@ -9,9 +9,9 @@ image: https://f000.backblazeb2.com/file/domcycling/2024-02-18-more-from-stretfo
 layout: post
 tags:
 - Cycling
-- infrastructure
+- Infrastructure
 - Kingsway
-- stretford
+- Stretford
 title: More from Stretford-on-sea (Kingsway) - February 2024
 ---
 

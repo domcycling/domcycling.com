@@ -16,9 +16,9 @@ tags:
 - Den Haag
 - Grote Marktstraat
 - Haagse Bos
-- The Hague
 - Wassenaar
 title: 'Netherlands 25: Riding from Duinrell to Den Haag'
+description: "Cycling the 13 km from Duinrell to Den Haag, a wander round the city and the ride back."
 ---
 
 As the closest big city, [Den Haag]({{ site.baseurl }}/tag/den-haag/) is a regular visit when we're staying at [Duinrell]({{ site.baseurl }}/duinrell/). Being just 13 km away on bike, it's a fairly manageable ride, with multiple routes to choose from. With us staying at Duinrell for two weeks, we'd end up going there a couple of times on this trip.

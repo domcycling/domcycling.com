@@ -10,6 +10,7 @@ date: 2025-07-07 18:03:07 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2025-07-07-netherlands-24-cycling-in-amersfoort/20240728_172236.webp
 layout: post
 title: 'Netherlands 24: Cycling in Amersfoort'
+description: "What cycling is like in Amersfoort, from the infrastructure to the cycling culture."
 ---
 
 In a not too surprising turn of events, we returned to The Netherlands for our main summer holiday in 2024. After taking a break in 2023, we just couldn't keep away! As had become the custom, we'd split our trip in two, spending one week somewhere we'd not stayed before and the other week at [Duinrell]({{ site.baseurl }}/category/duinrell/).

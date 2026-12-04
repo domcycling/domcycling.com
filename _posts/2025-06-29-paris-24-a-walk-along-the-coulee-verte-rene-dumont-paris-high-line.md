@@ -10,17 +10,15 @@ layout: post
 tags:
 - Bastille
 - Boulevard Vincent Auriol
-- Coulée Verte
 - Coulée verte René-Dumont
-- High Line
 - La Felicità
 - Paris
-- Promenade Plantée
 - Rue de Rivoli
 - Seine
 - Station F
-- street art
+- Street art
 title: 'Paris 24: A walk along the Coulée verte René-Dumont, Paris'' High Line'
+description: "Walking the Coulée verte René-Dumont, the elevated park known as Paris' High Line, with lunch at Station F."
 ---
 
 For our final day in Paris, we planned to take it easy with a stroll along the Coulée verte René-Dumont, otherwise known as the Promenade Plantée. Running along an old railway viaduct in the 12th arrondissement, in recent years this has been dubbed Paris' High Line, but it predates New York's High Line by 16 years.

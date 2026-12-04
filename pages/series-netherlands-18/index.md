@@ -3,6 +3,7 @@ category: Netherlands 18
 layout: series
 permalink: /series/netherlands-18/
 title: Netherlands 18
+description: "Rides from Bovenkarspel and Duinrell in 2018: Enkhuizen, Hoorn, Amsterdam, the Houtribdijk, Madurodam and Zoetermeer."
 ---
 
 2018 saw us return to The Netherlands once again. On top of our usual trip to [Duinrell]({{ site.baseurl }}/duinrell/), we arranged to spend a week in Bovenkarspel, in the region of West-Frisia, North Holland. After a successful crossing the year before, we took the overnight ferry again from Hull to Rotterdam.

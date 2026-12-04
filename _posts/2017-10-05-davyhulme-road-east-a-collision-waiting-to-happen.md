@@ -7,8 +7,8 @@ date: 2017-10-05 21:29:54 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2017-10-05-davyhulme-road-east-a-collision-waiting-to-happen/davyhulme-road-east.webp
 layout: post
 tags:
-- stretford
-- trafford
+- Stretford
+- Trafford
 title: Davyhulme Road East, a collision waiting to happen
 ---
 

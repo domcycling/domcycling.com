@@ -16,6 +16,7 @@ tags:
 - Burgemeester Waaijerbrug
 - Rotterdam
 title: 'Netherlands 25: Riding from Duinrell to Rotterdam'
+description: "Cycling from Duinrell to Rotterdam, exploring the city and riding back to Wassenaar."
 ---
 
 Despite staying fairly close by, we've only actually been to Rotterdam twice over the years, prior to our 2025 trip. We first went there in [2013]({{ site.baseurl }}/2020/06/29/netherlands-20-2013/#rotterdam), when the kids were small, then three of us returned in [2022]({{ site.baseurl }}/2023/01/15/netherlands-22-a-multimodal-trip-to-rotterdam/), making a multimodal trip there.

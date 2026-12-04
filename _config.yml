@@ -1,7 +1,14 @@
 title: Dom Cycling
 url: https://domcycling.com
 baseurl: ''
-description: A blog about cycling and urbanism, by someone called Dom
+description: A blog about urbanism and cycling in Manchester, UK and beyond
+author: Dom
+social:
+  name: Dom Cycling
+  links:
+  - https://bsky.app/profile/domcycling.com
+  - https://www.youtube.com/@domcycling
+  - https://www.tiktok.com/@dom.cycling
 logo: /assets/images/logo.png
 cloudflare_analytics_token: dd752de3fb4d49b786a2eda811be2f25
 google_my_map: 1t604Hoz4WyCW9ApULpSd9prWDlu78Ms

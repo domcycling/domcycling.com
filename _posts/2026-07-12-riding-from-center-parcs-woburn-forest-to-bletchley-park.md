@@ -22,6 +22,7 @@ tags:
 - Woburn
 - Woburn Forest
 title: Riding from Center Parcs Woburn Forest to Bletchley Park
+description: "Cycling from Center Parcs Woburn Forest to Bletchley Park, with the route and map."
 ---
 
 After an [initial short ride outside Center Parcs Woburn Forest]({{ site.baseurl }}/2026/05/31/short-ride-outside-center-parcs-woburn-forest/), during our Easter 2026 trip, I was keen to explore a bit further. With a trip planned to Bletchley Park, it seemed like a great opportunity for a ride.

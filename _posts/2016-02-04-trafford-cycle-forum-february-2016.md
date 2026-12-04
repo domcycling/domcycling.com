@@ -6,7 +6,7 @@ date: 2016-02-04 18:56:07 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2016-02-04-trafford-cycle-forum-february-2016/dsc_2036.webp
 layout: post
 tags:
-- trafford
+- Trafford
 title: Trafford Cycle Forum - February 2016
 ---
 

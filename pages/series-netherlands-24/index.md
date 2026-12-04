@@ -3,6 +3,7 @@ category: Netherlands 24
 layout: series
 permalink: /series/netherlands-24/
 title: Netherlands 24
+description: "A week in Amersfoort and a week at Duinrell in 2024, with rides to Utrecht, Leiden, Den Haag and the coast."
 ---
 
 After having a break in 2023, we returned to the Netherlands in 2024 for our eleventh visit as a family. As has become the custom in recent years, in addition to staying in Duinrell, we'd split the trip with another location in the Netherlands, ideally somewhere we've not been to.

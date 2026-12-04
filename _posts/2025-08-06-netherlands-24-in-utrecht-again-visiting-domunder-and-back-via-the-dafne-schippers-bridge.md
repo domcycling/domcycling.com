@@ -25,6 +25,7 @@ tags:
 - Utrecht
 title: 'Netherlands 24: In Utrecht again, visiting DOMunder and back via the Dafne
   Schippers Bridge'
+description: "Back to Utrecht to visit DOMunder, returning to Amersfoort by way of the Dafne Schippers Bridge."
 ---
 
 As I mentioned in [Riding the F28 fast route to Utrecht]({{ site.baseurl }}/2025/07/12/netherlands-24-riding-the-f28-fast-route-to-utrecht/), we ended up returning to Utrecht for the second time during our week in Amersfoort. This gave me opportunity to cycle along the F28 Fast Cycle Route again as well as try a longer route on the way back, taking in a little bit of Utrecht.

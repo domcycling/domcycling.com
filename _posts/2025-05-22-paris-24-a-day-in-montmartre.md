@@ -11,6 +11,7 @@ tags:
 - Montmartre
 - Paris
 title: 'Paris 24: A day in Montmartre'
+description: "Cycling to Montmartre, walking up to the Sacré-Cœur and wandering round one of Paris' most distinctive districts."
 ---
 
 For our first full day in Paris, we decided to go somewhere we'd not managed to on our previous visits to the city, the Montmartre district. Being a large hill with the Basilique du Sacré-Cœur on top of it, it's a very distinctive district in Paris, visible from many other parts of the city.

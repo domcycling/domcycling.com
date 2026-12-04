@@ -14,6 +14,7 @@ tags:
 - Berlin Wall
 - Bernauer Straße
 title: 'Berlin 23: Berlin Wall Memorial on Bernauer Straße'
+description: "Visiting the Berlin Wall Memorial on Bernauer Straße, a 1.4 km preserved section of the former border strip."
 ---
 
 One of the key places we wanted to visit during our trip to Berlin in 2023 was the Berlin Wall Memorial on Bernauer Straße. The memorial is a 1.4 km preserved section of the former border strip, as it was at the end of the 1980s.

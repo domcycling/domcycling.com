@@ -6,7 +6,7 @@ date: 2017-05-05 11:12:26 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2017-05-05-trafford-cycle-forum-may-2017/dsc_2036.webp
 layout: post
 tags:
-- trafford
+- Trafford
 title: Trafford Cycle Forum – May 2017
 ---
 

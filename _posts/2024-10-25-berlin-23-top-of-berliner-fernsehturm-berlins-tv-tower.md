@@ -12,7 +12,6 @@ redirect_from:
 tags:
 - Berlin
 - Fernsehturm
-- TV Tower
 title: 'Berlin 23: Top of Berliner Fernsehturm, Berlin''s TV Tower'
 ---
 

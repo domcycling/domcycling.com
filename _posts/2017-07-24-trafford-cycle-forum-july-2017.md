@@ -6,7 +6,7 @@ date: 2017-07-24 11:15:20 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2017-07-24-trafford-cycle-forum-july-2017/dsc_2036.webp
 layout: post
 tags:
-- trafford
+- Trafford
 title: Trafford Cycle Forum – July 2017
 ---
 

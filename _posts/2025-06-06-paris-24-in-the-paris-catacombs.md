@@ -12,6 +12,7 @@ tags:
 - Paris Catacombs
 - Partisan Café Artisanal
 title: 'Paris 24: In the Paris Catacombs'
+description: "A rainy day in Paris: wandering round the Marais and visiting the Catacombs, resting place of over 6 million people."
 ---
 
 Before arriving in Paris, given that the forecast wasn't looking great, we had a list of rainy day activities planned. Top of that list was a trip [The Paris Catacombs](https://www.catacombes.paris.fr/en), an ossuary containing the remains of more than 6 million people. So as our fourth day in the city was one of those rainy days, we made plans to go there.

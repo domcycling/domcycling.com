@@ -24,7 +24,7 @@ tags:
 - EuroVelo
 - Gira
 - Graça
-- infrastructure
+- Infrastructure
 - Tagus
 title: 'Lisbon 26: Cycling in Lisbon'
 ---

@@ -14,8 +14,8 @@ tags:
 - Scheelhoek
 - Stellendam
 - Tij Observatory
-- Vogelobservatorium Tij
 title: 'Netherlands 25: Visiting the Tij Observatory'
+description: "A detour through Zeeland to the Scheelhoek nature reserve and the Tij Observatory in Stellendam."
 ---
 
 With some time to spare on our journey back from the Netherlands, we decided to take a detour through Zeeland. This south eastern area in the Netherlands is famous for its islands and peninsulas. These features gives the province its name, Zeeland meaning Sealand.

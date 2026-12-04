@@ -11,7 +11,6 @@ layout: post
 tags:
 - Den Haag
 - Haagse Bos
-- The Hague
 title: 'Netherlands 15: The route to Wassenaarse Slag'
 ---
 

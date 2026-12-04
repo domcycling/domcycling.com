@@ -328,6 +328,8 @@ main.wrap { padding-top: 32px; padding-bottom: 56px; }
 /* ---------- Home page cards ---------- */
 
 .site-description {
+  font-weight: 400;
+  line-height: 1.5;
   font-family: var(--heading);
   font-size: 1.25rem;
   color: var(--muted);

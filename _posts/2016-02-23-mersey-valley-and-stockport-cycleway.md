@@ -10,7 +10,7 @@ image: https://f000.backblazeb2.com/file/domcycling/2016-02-23-mersey-valley-and
 layout: post
 tags:
 - Cycling
-- infrastructure
+- Infrastructure
 - Mersey Valley
 - NCN
 - Stockport Cycleway

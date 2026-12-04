@@ -27,6 +27,7 @@ tags:
 - Pink Street
 - Tagus
 title: 'Lisbon 26: Two weeks in Lisbon'
+description: "Two weeks in Lisbon in August: where we stayed, trams and public transport, food and drink, and things to do."
 ---
 
 After our [2025 trip to Duinrell in The Netherlands]({{ site.baseurl }}/series/netherlands-25), we fancied going somewhere very different for our main break in 2026. With its summer sunshine and steep hills, in many ways, you couldn't more different than Lisbon.
@@ -188,7 +189,7 @@ This meant my experiences cycling in Lisbon largely consisted of an e-bike tour 
 ![Bidirectional cycle path on Avenida Duque de Ávila](https://f000.backblazeb2.com/file/domcycling/2026-11-22-two-weeks-in-lisbon/img_6588.webp){: loading="lazy"}
 *Bidirectional cycle path on Avenida Duque de Ávila*
 
-Having gone there with low expectations, I was pleasantly surprised by some of the cycling infrastructure in Lisbon, partly in some of the more modern parts of the city during the bike tour, but also riding along the river Belém. Something I'll come back to in further posts.
+Having gone there with low expectations, I was pleasantly surprised by some of the cycling infrastructure in Lisbon, partly in some of the more modern parts of the city during the bike tour, but also riding along the river Belém. Something I've since covered in [Cycling in Lisbon]({{ site.baseurl }}/2026/12/03/cycling-in-lisbon/).
 
 ![Riding along the river front on a Gira bike share bike](https://f000.backblazeb2.com/file/domcycling/2026-11-22-two-weeks-in-lisbon/img_8697.webp){: loading="lazy"}
 *Riding along the river front on a Gira bike share bike*

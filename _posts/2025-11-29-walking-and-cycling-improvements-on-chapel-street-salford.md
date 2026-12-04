@@ -10,6 +10,7 @@ layout: post
 tags:
 - Chapel Street
 title: Walking and cycling improvements on Chapel Street, Salford
+description: "The completed walking and cycling improvements on Chapel Street in Salford, finished ahead of schedule."
 ---
 
 After commencing work in April this year, the [walking and cycling improvements on Chapel Street](https://www.salford.gov.uk/chapelstreetworks) have been completed ahead of schedule, at the end of November 2025. The work was originally due to be completed in early 2026.

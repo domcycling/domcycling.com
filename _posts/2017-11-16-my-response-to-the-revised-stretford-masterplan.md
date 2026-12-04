@@ -6,9 +6,9 @@ date: 2017-11-16 21:46:34 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2017-11-16-my-response-to-the-revised-stretford-masterplan/lacy-street-1.webp
 layout: post
 tags:
-- stretford
+- Stretford
 - Stretford Masterplan
-- trafford
+- Trafford
 - UA92
 title: My response to the revised Stretford Masterplan
 ---

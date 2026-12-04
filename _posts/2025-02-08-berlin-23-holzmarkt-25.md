@@ -14,6 +14,7 @@ tags:
 - Friedrichshain
 - Holzmarkt 25
 title: 'Berlin 23: Holzmarkt 25'
+description: "Exploring Holzmarkt 25, the urban village cooperative on the banks of the Spree in Berlin."
 ---
 
 Having seen about the urban village cooperative that was once home to the famous Bar 25 before going, we were really keen on visiting [Holzmarkt 25](https://www.holzmarkt.com/) during our stay in Berlin. We ended up liking it there so much, we went twice!

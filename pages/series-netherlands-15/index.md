@@ -3,6 +3,7 @@ category: Netherlands 15
 layout: series
 permalink: /series/netherlands-15/
 title: Netherlands 15
+description: "Cycling in The Hague and around Duinrell on our 2015 family trip, including rides to Wassenaarse Slag and Leiden."
 ---
 
 In 2015, we made our seventh trip to The Netherlands as a family, splitting the holiday between [The Hague]({{ site.baseurl }}/tag/den-haag/) and [Duinrell]({{ site.baseurl }}/category/duinrell/).

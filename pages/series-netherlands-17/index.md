@@ -3,6 +3,7 @@ category: Netherlands 17
 layout: series
 permalink: /series/netherlands-17/
 title: Netherlands 17
+description: "A week in Utrecht and a trip to Duinrell in 2017: cycle parking, De Haar Castle and rides to Leiden and the coast."
 ---
 
 At the end of May 2017, we made what seems to be our annual visit to The Netherlands. On top of our usual trip to [Duinrell]({{ site.baseurl }}/duinrell/), we arranged to spend a week in [Utrecht]({{ site.baseurl }}/tag/utrecht/) in an Airbnb apartment. For the first time, we took the overnight ferry from Hull to Rotterdam, which turned out to be a really enjoyable experience.

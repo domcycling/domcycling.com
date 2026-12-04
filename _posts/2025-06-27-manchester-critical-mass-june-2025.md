@@ -6,6 +6,7 @@ date: 2025-06-27 21:44:42 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2025-06-27-manchester-critical-mass-june-2025/img_0786.webp
 layout: post
 title: Manchester Critical Mass - June 2025
+description: "Photos from Manchester Critical Mass in June 2025, with a good turnout and a couple of sound systems."
 ---
 
 I wasn't able to make last month's Critical Mass, after going in [April]({{ site.baseurl }}/2025/04/25/manchester-critical-mass-april-2025/) for the first time in a long time. While it wasn't exactly sunny, it was pretty warm and remained dry for the ride, which is always a bonus!

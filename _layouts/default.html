@@ -6,6 +6,11 @@
   {%- comment -%} Marks that JavaScript runs, before the page first draws, so the CSS can collapse galleries without readers who have it turned off losing their photos. {%- endcomment %}
   <script>document.documentElement.classList.add("js");</script>
   {% seo %}
+  {%- assign tagged = site.tags[page.tag].size | default: 0 %}
+  {%- if page.layout == "tag" and tagged < 2 %}
+  {%- comment -%} A tag page listing one post adds nothing to search results; it stays reachable and its links are still followed. {%- endcomment %}
+  <meta name="robots" content="noindex, follow">
+  {%- endif %}
   {% feed_meta %}
   {% if site.logo %}
   <link rel="icon" href="{{ site.logo | relative_url }}">

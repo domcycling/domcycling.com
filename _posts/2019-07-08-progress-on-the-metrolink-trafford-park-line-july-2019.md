@@ -8,10 +8,8 @@ date: 2019-07-08 20:34:09 +0000
 image: https://f000.backblazeb2.com/file/domcycling/2019-07-08-progress-on-the-metrolink-trafford-park-line-july-2019/20190707_161829.webp
 layout: post
 tags:
-- MetrolinkTPL
-- TPL
-- trafford
 - Trafford Park Line
+- Trafford
 title: Progress on the Metrolink Trafford Park Line - July 2019
 ---
 

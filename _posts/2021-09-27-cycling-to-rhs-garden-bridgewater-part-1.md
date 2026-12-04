@@ -13,7 +13,7 @@ tags:
 - Manchester Ship Canal
 - Monton
 - RHS Garden Bridgewater
-- stretford
+- Stretford
 - Worsley
 title: Cycling to RHS Garden Bridgewater (Part 1)
 ---

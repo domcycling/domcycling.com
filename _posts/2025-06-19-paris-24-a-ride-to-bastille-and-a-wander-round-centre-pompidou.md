@@ -14,6 +14,7 @@ tags:
 - Travel
 - Tunnel des Tuileries
 title: 'Paris 24: A ride to Bastille and a wander round Centre Pompidou'
+description: "Cycling to Place de la Bastille and a visit to the Centre Pompidou before its closure for renovation."
 ---
 
 With our fifth day in Paris looking like another museum day, we arranged to visit the next rainy day activity on our list, a trip to the Centre Pompidou, the famous museum of modern art, designed in the high-tech style by the team of Richard Rogers, Su Rogers and Renzo Piano.

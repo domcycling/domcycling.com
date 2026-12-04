@@ -11,9 +11,7 @@ redirect_from:
 - /2023/01/23/the-route-to-katwijk-and-noordwijk/
 tags:
 - Duinrell
-- Katwijk
 - Katwijk aan Zee
-- Noordwijk
 - Noordwijk aan Zee
 title: 'Netherlands 22: The route to Katwijk and Noordwijk'
 ---

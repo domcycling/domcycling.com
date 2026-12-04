@@ -14,6 +14,7 @@ tags:
 - Lichtenberg
 - Stasi Museum
 title: 'Berlin 23: Stasi Museum'
+description: "A visit to the Stasi Museum in Lichtenberg, once the headquarters of East Germany's secret police, and the ride back."
 ---
 
 High on the list of places we were keen to visit was the Stasi Museum, once the headquarters of the infamous Ministry for State Security, commonly known as the Stasi. It is now a research and memorial centre concerning the political system of the former East Germany, officially the German Democratic Republic (GDR).
