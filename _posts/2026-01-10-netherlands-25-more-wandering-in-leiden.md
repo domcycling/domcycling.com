@@ -16,6 +16,7 @@ tags:
 - Valkenburgse Meer
 - Wassenaar
 title: 'Netherlands 25: More wandering in Leiden'
+description: "A second ride from Duinrell to Leiden in 2025, with more wandering round the city."
 ---
 
 With us spending two weeks at Duinrell, we ended up returning to [Leiden]({{ site.baseurl }}/tag/leiden/) multiple during our 2025 trip. With it being a fairly short ride away and such a pleasant place to spend time, how could we not?!

@@ -14,6 +14,7 @@ tags:
 - Swimming
 - Zwembad De Breek
 title: 'Netherlands 24: Bosbad Amersfoort, an outdoor swimming pool in the forest'
+description: "Swimming at Bosbad Amersfoort, a public outdoor pool in the forest, followed by an ice cream."
 ---
 
 We were fortunate to have some really fantastic weather during our week in Amersfoort. It was so good that we were keen to find somewhere to go for a swim. Given where we were, there weren't any beaches nearby, so it'd mean a travelling further afield or finding an alternative.

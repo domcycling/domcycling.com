@@ -15,6 +15,7 @@ tags:
 - Soesterberg
 - Vliegbasis Soesterberg
 title: 'Netherlands 24: Riding to the Nationaal Militair Museum'
+description: "Cycling from Amersfoort to the Nationaal Militair Museum at the former Soesterberg airbase."
 ---
 
 It was another lovely sunny day on our last day in Amersfoort, so we decided to make the most of it, with a wander round the weekly markets, followed by a ride to the [Nationaal Militair Museum](https://www.nmm.nl/en/).

@@ -18,6 +18,7 @@ tags:
 - Valkenburg
 - Wassenaar
 title: 'Netherlands 24: Riding around Wassenaar'
+description: "A quick morning ride from Duinrell around Wassenaar and past the RijnlandRoute works."
 ---
 
 On our first full day at Duinrell and while everyone was getting ready, I set out on a quick morning ride around Wassenaar. This is a familiar route that I've ridden previously and covered some of it in 2022, when [construction of the A44 RijnlandRoute]({{ site.baseurl }}/2022/12/28/netherlands-22-around-wassenaar-and-valkenburg/) was in progress.

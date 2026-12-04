@@ -15,6 +15,7 @@ tags:
 - Katwijk
 - Katwijk aan Zee
 title: 'Netherlands 24: Loop ride from Duinrell to Katwijk'
+description: "A morning loop ride from Duinrell across the dunes to the seaside town of Katwijk, with the route."
 ---
 
 On the sixth day of our week at Duinrell, having a little time to kill in the morning, I headed out onto the dunes for a quick loop ride to [Katwijk]({{ site.baseurl }}/tag/katwijk/). This is somewhere we'd been previously, back in [2016]({{ site.baseurl }}/2016/06/18/netherlands-16-the-route-to-katwijk-aan-zee/) and [2022]({{ site.baseurl }}/2023/01/23/netherlands-22-the-route-to-katwijk-and-noordwijk/) and is a pleasant ride with multiple route options.

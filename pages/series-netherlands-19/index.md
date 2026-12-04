@@ -3,6 +3,7 @@ category: Netherlands 19
 layout: series
 permalink: /series/netherlands-19/
 title: Netherlands 19
+description: "Cycling from Hulshorst and Duinrell in 2019: Nunspeet, Harderwijk, Utrecht, Voorburg and Delft."
 ---
 
 2019 saw us back in The Netherlands once again. On top of our usual visit to [Duinrell]({{ site.baseurl }}/duinrell/), we arranged a week in [Hulshorst]({{ site.baseurl }}/tag/hulshorst/), in the province of Gelderland. We took the overnight ferry from Hull to Rotterdam again, taking our car with bikes on the back.

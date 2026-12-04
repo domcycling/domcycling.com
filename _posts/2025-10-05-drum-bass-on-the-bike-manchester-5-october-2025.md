@@ -10,6 +10,7 @@ tags:
 - Drum & Bass
 - Drum & Bass on the Bike
 title: Drum & Bass on the Bike Manchester – 5 October 2025
+description: "Photos from Dom Whiting's surprise Drum & Bass on the Bike ride in Manchester on 5 October 2025."
 ---
 
 It was great to see Dom Whiting return to Manchester in October 2025, for a rather last minute surprise Drum & Bass ride. He had asked his followers on Facebook a week before to vote for either Liverpool or Manchester and Manchester won!

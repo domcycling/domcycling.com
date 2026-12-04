@@ -19,6 +19,7 @@ tags:
 - Tikibad
 - Wassenaar
 title: 'Netherlands 24: Back at Duinrell'
+description: "Back at Duinrell holiday park in Wassenaar: the theme park and where we ate and had ice cream."
 ---
 
 After a week in Amersfoort, we made our way west to Wassenaar to [Duinrell]({{ site.baseurl }}/duinrell/) for the second week of our 2024 trip. For anyone who doesn't know, Duinrell is an amusement and holiday park, located about 10 km outside Den Haag.

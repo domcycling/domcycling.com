@@ -18,6 +18,7 @@ tags:
 - Zoetermeer
 - Zoetermeer Westerpark
 title: 'Netherlands 24: Riding to the Burgemeester Waaijerbrug bridge'
+description: "A ride from Duinrell to the Burgemeester Waaijerbrug, a striking bridge in Zoetermeer, with the route."
 ---
 
 With some time to spare for a ride, I decided to head out to somewhere I'd been before, the Burgemeester Waaijerbrug bridge. This distinctive structure is somewhere I'd ridden to back in 2018, as part of a [ride to Zoetermeer]({{ site.baseurl }}/2018/07/26/netherlands-18-the-route-to-zoetermeer/), after reading all about it on [Bicycle Dutch](https://bicycledutch.wordpress.com/2014/01/16/spectacular-zoetermeer-cycle-bridge/).

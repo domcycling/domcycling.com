@@ -9,6 +9,7 @@ layout: post
 tags:
 - Kingsway
 title: Back in Costa del Stretford at the completed Kingsway scheme
+description: "The completed Kingsway scheme in Stretford: what works well for walking and cycling, and what could be better."
 ---
 
 A lot has happened since [my last post on Kingsway, back in February 2024]({{ site.baseurl }}/2024/02/18/more-from-stretford-on-sea-kingsway-february-2024/). At that time, I was checking out the newly installed sun loungers, which were receiving some attention in the media, due to another disingenuous campaign by Trafford Tories, who clearly don't like money being spent outside their heartland in the south of the borough.

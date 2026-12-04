@@ -14,6 +14,7 @@ tags:
 - europe
 - Fat Tire Tours
 title: 'Berlin 23: Fat Tire Tour of Berlin'
+description: "A Fat Tire bike tour of Berlin, and why a bike tour is a great way to get to know a new city."
 ---
 
 Since we did our first [Fat Tire Tour](https://www.fattiretours.com/berlin/) of Berlin back in 2008 before we had kids, I've often recommended doing a bike tour as a way getting familiar in a new city. Not only do you become familiar with the city's key tourist destinations and history, you develop a certain geographic knowledge you can only get on a bike.

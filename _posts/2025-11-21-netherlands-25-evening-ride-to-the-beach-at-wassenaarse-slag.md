@@ -16,6 +16,7 @@ tags:
 - Wassenaarse Slag
 - Wassenaarseslag
 title: 'Netherlands 25: Evening ride to the beach at Wassenaarse Slag'
+description: "An evening ride from Duinrell to the beach at Wassenaarse Slag, with the sun setting over the sea."
 ---
 
 If I'm honest, I've already done this route to death already, so why am I back with another post covering a ride to the beach at [Wassenaarse Slag]({{ site.baseurl }}/tag/wassenaarse-slag/)? Well, largely as this was an evening ride, with a few nice shots of the sun setting over sea.

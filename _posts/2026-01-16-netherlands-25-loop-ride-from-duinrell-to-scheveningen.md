@@ -15,6 +15,7 @@ tags:
 - The Hague
 - Wassenaar
 title: 'Netherlands 25: Loop ride from Duinrell to Scheveningen'
+description: "A loop ride from Duinrell to the beach resort of Scheveningen on its fantastic cycle paths, with the route."
 ---
 
 I had some spare time and the was sun shining. So I decided to head out on a ride to [Scheveningen]({{ site.baseurl }}/tag/scheveningen/), the seaside town in [Den Haag]({{ site.baseurl }}/tag/den-haag/), southwest of [Duinrell]({{ site.baseurl }}/duinrell/). This is somewhere we've been a few times in the past, but not actually that many. Last time was during our [2024 trip]({{ site.baseurl }}/series/netherlands-24/), as part of a [ride to Den Haag and Madurodam]({{ site.baseurl }}/2025/10/04/netherlands-24-riding-to-den-haag-and-scheveningen-via-madurodam/).

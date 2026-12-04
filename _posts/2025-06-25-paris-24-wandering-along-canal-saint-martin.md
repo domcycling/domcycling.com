@@ -15,6 +15,7 @@ tags:
 - Parc des Buttes-Chaumont
 - Paris
 title: 'Paris 24: Wandering along Canal Saint-Martin'
+description: "A walk along Canal Saint-Martin in Paris and on to Parc des Buttes-Chaumont, with the rides there and back."
 ---
 
 After a couple of rainy days, we wanted to make the most of a dry day by going for a wander along Paris' Canal Saint-Martin. Located in the north east of the city, it connects the Canal de l’Ourcq to the Seine, travelling in a tunnel for nearly half its length.

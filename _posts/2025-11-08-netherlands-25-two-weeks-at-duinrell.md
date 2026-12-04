@@ -24,6 +24,7 @@ tags:
 - Wassenaar
 - Wassenaarse Slag
 title: 'Netherlands 25: Two weeks at Duinrell'
+description: "Two weeks at Duinrell in Wassenaar: the holiday park, places to eat and trips out in 2025."
 ---
 
 Regular readers will no doubt be familiar with our yearly trips to the holiday and amusement park [Duinrell]({{ site.baseurl }}/duinrell/) in the town of [Wassenaar]({{ site.baseurl }}/tag/wassenaar/). In 2025, instead of staying at an additional location in the [Netherlands]({{ site.baseurl }}/category/netherlands/) as we had done for a number of years, we'd arranged to spend the full two weeks at Duinrell.

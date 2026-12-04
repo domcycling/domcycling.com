@@ -17,6 +17,7 @@ tags:
 - Huis ten Bosch
 - Wassenaar
 title: 'Netherlands 25: Riding from Duinrell to Delft'
+description: "Cycling directly from Duinrell to Delft for the first time, a wander round the city and the ride back."
 ---
 
 The wonderful city of [Delft]({{ site.baseurl }}/tag/delft/) is somewhere we've been a few times over the years, with our [last visit there in 2022]({{ site.baseurl }}/2023/05/25/netherlands-22-a-day-out-in-delft/). While we've got there by various means, including bike, tram and car, we've never cycled there directly from Duinrell.

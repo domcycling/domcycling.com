@@ -13,6 +13,7 @@ tags:
 - Kreuzberg
 - Landwehr Canal
 title: 'Berlin 23: Back at Holzmarkt 25 and a wander along the Landwehr Canal'
+description: "A last day in Berlin: back to Holzmarkt 25, then a walk along the Landwehr Canal through Kreuzberg."
 ---
 
 For our final day in Berlin, we decided to do something familiar and something new. After having such a pleasant time on our [previous visit to Holzmarkt 25]({{ site.baseurl }}/2025/02/08/berlin-23-holzmarkt-25/), we decided it was well worth another visit.

@@ -15,6 +15,7 @@ tags:
 - Bedfordshire
 - Woburn Forest
 title: Center Parcs Woburn Forest
+description: "A short Easter break at Center Parcs Woburn Forest: swimming, activities, cycling, running, food and changeover day."
 ---
 
 After previously enjoying ours stays at Center Parcs at [Sherwood Forest in 2024]({{ site.baseurl }}/2025/10/25/center-parcs-sherwood-forest/) and [Elveden Forest in 2025]({{ site.baseurl }}/2025/11/01/center-parcs-elveden-forest/), we decided to try out Center Parcs in Woburn Forest for a short break during the 2026 Easter holidays.

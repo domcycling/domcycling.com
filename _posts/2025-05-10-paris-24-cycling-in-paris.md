@@ -13,6 +13,7 @@ tags:
 - Paris
 - Vélib
 title: 'Paris 24: Cycling in Paris'
+description: "Cycling in Paris in 2024: the new infrastructure, what's good and bad, cycling culture and the Vélib bike share."
 ---
 
 Somewhat understably, Paris has become a poster child for cycling and urbanism in recent years. With mayor Anne Hidalgo's visionary leadership demonstrating what can be achieved with sufficient political will, she's transformed the city from a cycling no-go, to a model for other cities to follow.

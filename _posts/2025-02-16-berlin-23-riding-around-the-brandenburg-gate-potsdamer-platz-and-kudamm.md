@@ -16,6 +16,7 @@ tags:
 - Kurfürstendamm
 - Potsdamer Platz
 title: 'Berlin 23: Riding around the Brandenburg Gate, Potsdamer Platz and Ku''damm'
+description: "Riding a Nextbike around Berlin to the Brandenburg Gate, Potsdamer Platz and Ku'damm."
 ---
 
 After a morning at [Holzmarkt 25]({{ site.baseurl }}/2025/02/08/germany-23-holzmarkt-25/), we decided to go for a wander to a few places in the afternoon, starting with a return visit to the Brandenburg Gate, then over to Potsdamer Platz and finally to Kurfürstendamm, or Ku'damm for short.

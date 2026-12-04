@@ -12,6 +12,7 @@ tags:
 - Stretford Mall
 - Stretford Town Centre
 title: Welcome to Sir Tony Lloyd Square, at the heart of Stretford's new town centre
+description: "The opening of Sir Tony Lloyd Square, the first phase of Stretford's new traffic-free town centre."
 ---
 
 After many years of hoping, and a few years of development, the first phase of Stretford's new town centre is finally open! While there's still much work to be done on the fit-out of the units, there was a party atmosphere in the new Sir Tony Lloyd Square today for the official opening.

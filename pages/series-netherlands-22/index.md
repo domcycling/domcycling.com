@@ -3,6 +3,7 @@ category: Netherlands 22
 layout: series
 permalink: /series/netherlands-22/
 title: Netherlands 22
+description: "Back in the Netherlands in 2022: rides from Duinrell and Zaandam to Rotterdam, Leiden, Amsterdam, Zaanse Schans and Delft."
 ---
 
 2022 saw us return to The Netherlands and [Duinrell]({{ site.baseurl }}/category/duinrell/) for the first time since 2019, after the pandemic put paid to our plans for 2020 and 2021. We arrived on the overnight Hull to Rotterdam ferry, with our usual haul of bikes on the back of the car.

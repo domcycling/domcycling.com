@@ -13,6 +13,7 @@ tags:
 - Milton Keynes
 - Redways
 title: Riding the Redways of Milton Keynes
+description: "Exploring the Redways, Milton Keynes' network of shared cycle routes, and the city centre."
 ---
 
 After seeing about the Redways some time ago, I've often thought about how I could engineer a trip to Milton Keynes to check them out. Arranging a short break to [Center Parcs]({{ site.baseurl }}/category/center-parcs/) Woburn Forest for Easter 2026 gave me the perfect opportunity to do this!

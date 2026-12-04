@@ -17,6 +17,7 @@ tags:
 - Elveden Forest
 - High Lodge
 title: Center Parcs Elveden Forest
+description: "Four days at Center Parcs Elveden Forest: food, activities, Bury St Edmunds and mountain biking at High Lodge."
 ---
 
 After having a really enjoyable time on our first family trip to [Center Parcs at Sherwood Forest in November 2024]({{ site.baseurl }}/2025/10/25/center-parcs-sherwood-forest/), we decided to give another Center Parcs a go for our Easter trip in April 2025.

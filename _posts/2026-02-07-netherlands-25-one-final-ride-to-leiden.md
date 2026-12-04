@@ -16,6 +16,7 @@ tags:
 - Valkenburgse Meer
 - Waagstalling
 title: 'Netherlands 25: One final ride to Leiden'
+description: "One last ride from Duinrell to Leiden on the final day of our 2025 trip."
 ---
 
 For the final full day of our [Duinrell]({{ site.baseurl }}/duinrell/) trip of 2025, we headed back to [Leiden]({{ site.baseurl }}/tag/leiden/) again. This would be the third time during our stay. We always enjoy visiting the city as well as the ride there, so any excuse to go back.

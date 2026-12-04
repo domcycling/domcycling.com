@@ -12,6 +12,7 @@ tags:
 - Paris
 title: 'Paris 24: Wandering round Parc Clichy-Batignolles – Martin Luther King and
   up the Arc de Triomphe'
+description: "Exploring Parc Clichy-Batignolles – Martin Luther King, a walk to Palais Garnier and up the Arc de Triomphe."
 ---
 
 After arriving in Paris and dumping our stuff at our Airbnb apartment, we were keen to get out and explore nearby. As I mentioned in the [first of the Paris 24 posts]({{ site.baseurl }}/2025/05/10/paris-24-cycling-in-paris/), we were staying in the 17th arrondissement in the north west of the city, in the Porte de Clichy neighbourhood, not far from the Périphérique.

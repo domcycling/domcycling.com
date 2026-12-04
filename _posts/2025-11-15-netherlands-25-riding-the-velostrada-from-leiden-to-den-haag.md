@@ -19,6 +19,7 @@ tags:
 - Velostrada
 - Voorschoten
 title: 'Netherlands 25: Riding the Velostrada from Leiden to Den Haag'
+description: "Riding the Velostrada, a direct high-quality cycle route between Leiden and Den Haag."
 ---
 
 Inspired once again by one of [Bicycle Dutch's post](https://bicycledutch.wordpress.com/2025/05/21/velostrada-a-high-quality-cycling-route-between-the-hague-and-leiden/), on our first full day at [Duinrell]({{ site.baseurl }}/category/duinrell/), I headed out for a quick ride along Velostrada, a direct cycling route between the cities of [Leiden]({{ site.baseurl }}/tag/leiden/) and [Den Haag]({{ site.baseurl }}/tag/den-haag/).

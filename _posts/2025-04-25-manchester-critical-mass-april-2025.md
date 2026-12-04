@@ -8,6 +8,7 @@ layout: post
 tags:
 - critical mass
 title: Manchester Critical Mass - April 2025
+description: "Photos from Manchester Critical Mass in April 2025, with two sound systems and a ride along the improved Deansgate."
 ---
 
 It's been a while since I've been to Manchester Critical Mass, close to two years now. Numbers had dropped off in recent years and it got a bit disheartening turning up.

@@ -17,6 +17,7 @@ tags:
 - Subtropical Swimming Paradise
 - Winter Wonderland
 title: Center Parcs Sherwood Forest
+description: "A family weekend at Center Parcs Sherwood Forest: the swimming, food, activities, Winter Wonderland and is it worth it?"
 ---
 
 With a big birthday to celebrate, in November 2024 we arranged to spend a long weekend at [Center Parcs Sherwood Forest](https://www.centerparcs.co.uk/discover-center-parcs/holiday-locations/sherwood-forest.html), arriving Friday evening. Center Parcs is somewhere we've wanted to go for some time, but with the high prices, we'd wondered whether it was worth it.

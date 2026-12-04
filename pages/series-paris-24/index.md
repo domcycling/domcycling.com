@@ -3,6 +3,7 @@ category: Paris 24
 layout: series
 permalink: /series/paris-24/
 title: Paris 24
+description: "A week in Paris in 2024: cycling and Vélib, Montmartre, the Catacombs, Canal Saint-Martin and the Coulée verte."
 ---
 
 At the end of May 2024, we headed for a week's trip to Paris, staying in a 5th floor Airbnb apartment in the 17th arrondissement. It had been sixteen years since we were last in Paris, when we went there as part of an interrailing trip, before we had kids, so we were keen to see what's changed.

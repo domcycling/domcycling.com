@@ -18,6 +18,7 @@ tags:
 - Wassenaar
 - Zijwatering Canal
 title: 'Netherlands 25: Riding from Duinrell to Leiden'
+description: "Another ride from Duinrell to Leiden, a wander round the city and a slightly different route back."
 ---
 
 Being the closest city, [Leiden]({{ site.baseurl }}/tag/leiden/) is a popular choice for a day trip away from to [Duinrell]({{ site.baseurl }}/category/duinrell/). Indeed, it's somewhere we have been to every time we've stayed there and I've written about our rides to the city numerous times in [2015]({{ site.baseurl }}/2015/07/20/netherlands-15-the-route-to-leiden/), [2017]({{ site.baseurl }}/2017/07/26/netherlands-17-the-route-to-leiden/), [2022]({{ site.baseurl }}/2023/02/01/netherlands-22-the-route-to-leiden/) and [2024]({{ site.baseurl }}/2025/09/13/netherlands-24-riding-from-duinrell-to-leiden/).

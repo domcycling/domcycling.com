@@ -19,6 +19,7 @@ tags:
 - Museum
 - Wassenaar
 title: 'Netherlands 25: Riding to Kunstmuseum Den Haag'
+description: "A ride to Kunstmuseum Den Haag, home of the world's largest Mondrian collection."
 ---
 
 Having been to [Den Haag]({{ site.baseurl }}/tag/den-haag/) the previous day, we decided to return to the city on the subsequent day. Though with a plan to visit [Kunstmuseum Den Haag](https://www.kunstmuseum.nl/en), the city's museum of modern art.

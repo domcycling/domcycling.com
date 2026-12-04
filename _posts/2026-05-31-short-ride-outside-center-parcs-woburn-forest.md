@@ -14,6 +14,7 @@ tags:
 - Bedfordshire
 - Woburn Forest
 title: Short ride outside Center Parcs Woburn Forest
+description: "An 11 km ride from Center Parcs Woburn Forest on off-road trails and quiet roads, with the route."
 ---
 
 While at [Center Parcs Woburn Forest]({{ site.baseurl }}/2026/05/08/center-parcs-woburn-forest/) in Easter 2026, I was keen to get off-site and explore the local area on bike. Prior to going, I spent some time looking for information about routes nearby and came across the [Cranfield Cycling](https://cranfieldcycling.co.uk/) blog, which became a useful guide.

@@ -12,6 +12,7 @@ tags:
 - Paris
 title: 'Paris 24: Cité des Sciences et de l''Industrie, Paris'' museum of science
   and industry'
+description: "A family visit to Cité des Sciences et de l'Industrie, Paris' science and industry museum, after lunch at Les Halles."
 ---
 
 As with the previous day, when we went to [The Paris Catacombs](https://www.catacombes.paris.fr/en), we were in need for another rainy day activity. Fortunately, we weren't short of those rainy day activities, with our youngest already very keen on visiting Paris' science and industry museum, [Cité des Sciences et de l'Industrie](https://www.cite-sciences.fr/en/home).

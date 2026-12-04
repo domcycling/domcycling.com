@@ -17,6 +17,7 @@ tags:
 - The Hague
 - Wassenaar
 title: 'Netherlands 24: Riding to Den Haag and Scheveningen via Madurodam'
+description: "Cycling from Duinrell to Madurodam, Den Haag and Scheveningen, with routes."
 ---
 
 Among the regular places we visit while we're at [Duinrell]({{ site.baseurl }}/category/duinrell/) is the fantastic miniature park [Madurodam]({{ site.baseurl }}/tag/madurodam/). It's somewhere we've been going since our first stay at Duinrell in 2012, with good reason, as there's so much to see and do there.

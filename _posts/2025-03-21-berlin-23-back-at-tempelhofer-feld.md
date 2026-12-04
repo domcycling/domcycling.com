@@ -15,6 +15,7 @@ tags:
 - Tempelhof Airport
 - Tempelhofer Feld
 title: 'Berlin 23: Back at Tempelhofer Feld'
+description: "Back at Tempelhofer Feld, Berlin's old airfield, with lunch in Kreuzberg and the Urban Nation museum on the way."
 ---
 
 After my [ride around Tempelhofer Feld]({{ site.baseurl }}/2025/03/07/berlin-23-a-long-wait-for-a-kebab-and-a-ride-on-an-old-runway-at-tempelhofer-feld/) the previous evening, I was keen to return there with the others. So after we'd been to the [DDR Museum]({{ site.baseurl }}/2025/03/09/berlin-23-ddr-museum/), we arranged to head over there, stopping for lunch and a visit to the [Urban Nation](https://urban-nation.com/) contemporary art museum on the way.

@@ -28,6 +28,7 @@ summaries:
     and August. We'd been to Duinrell the previous two years in 2012 and 2013 and
     loved it, so we knew we wanted to return.
 title: Netherlands 20
+description: "With the 2020 trip cancelled, a look back at our Netherlands holidays from 2012 to 2014."
 ---
 
 2020 was due to be our 10th consecutive trip to The Netherlands, with a stay at Vakantiepark Koningshof, not far from Katwijk, followed by a week at [Duinrell]({{ site.baseurl }}/category/duinrell/) with friends and family. Unfortunately, the coronavirus pandemic put a stop to that.

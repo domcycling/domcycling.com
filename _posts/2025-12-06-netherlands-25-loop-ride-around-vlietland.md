@@ -16,6 +16,7 @@ tags:
 - Vlietland
 - Voorschoten
 title: 'Netherlands 25: Loop ride around Vlietland'
+description: "An afternoon loop ride from Duinrell around the lakes of Vlietland, with the route."
 ---
 
 With a bit of time to spare, while everyone was doing their own thing, I had chance for a quick afternoon ride. Being somewhere we'd [briefly ridden to in 2022]({{ site.baseurl }}/2023/01/01/netherlands-22-the-route-to-vlietland/), I fancied exploring the area around Vlietland, a recreational area with lakes formed from the extraction of sand.

@@ -27,6 +27,7 @@ tags:
 - Pink Street
 - Tagus
 title: 'Lisbon 26: Two weeks in Lisbon'
+description: "Two weeks in Lisbon in August: where we stayed, trams and public transport, food and drink, and things to do."
 ---
 
 After our [2025 trip to Duinrell in The Netherlands]({{ site.baseurl }}/series/netherlands-25), we fancied going somewhere very different for our main break in 2026. With its summer sunshine and steep hills, in many ways, you couldn't more different than Lisbon.
